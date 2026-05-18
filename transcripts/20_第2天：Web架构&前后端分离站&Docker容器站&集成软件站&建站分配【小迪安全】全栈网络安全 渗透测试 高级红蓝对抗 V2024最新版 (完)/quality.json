@@ -1,0 +1,246 @@
+{
+  "segment_count": 3005,
+  "suspicious_count": 70,
+  "suspicious": [
+    {
+      "start": 1948.06,
+      "end": 1957.06,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-0.91"
+      ]
+    },
+    {
+      "start": 1957.06,
+      "end": 1970.06,
+      "text": "好了",
+      "reasons": [
+        "avg_logprob=-0.91"
+      ]
+    },
+    {
+      "start": 1970.06,
+      "end": 1971.06,
+      "text": "下的到左面",
+      "reasons": [
+        "avg_logprob=-0.91"
+      ]
+    },
+    {
+      "start": 2392.06,
+      "end": 2393.06,
+      "text": "把你把你把你把你把你",
+      "reasons": [
+        "possible repetition"
+      ]
+    },
+    {
+      "start": 3083.26,
+      "end": 3084.26,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.37"
+      ]
+    },
+    {
+      "start": 3085.0600000000004,
+      "end": 3085.6600000000003,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-1.37"
+      ]
+    },
+    {
+      "start": 3098.26,
+      "end": 3098.5600000000004,
+      "text": "完了",
+      "reasons": [
+        "avg_logprob=-1.37"
+      ]
+    },
+    {
+      "start": 3098.5600000000004,
+      "end": 3100.26,
+      "text": "我把明令稿忘记了",
+      "reasons": [
+        "avg_logprob=-1.37"
+      ]
+    },
+    {
+      "start": 3178.96,
+      "end": 3181.2200000000003,
+      "text": "把这边的关键",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3181.2200000000003,
+      "end": 3181.42,
+      "text": "然后呢",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3181.42,
+      "end": 3182.8,
+      "text": "把他按键",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3182.8,
+      "end": 3184.5,
+      "text": "然后呢",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3184.5,
+      "end": 3185.2400000000002,
+      "text": "把他按键",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3185.5,
+      "end": 3186.62,
+      "text": "把他按键",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3189.2200000000003,
+      "end": 3189.7200000000003,
+      "text": "好把他按键",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3189.7200000000003,
+      "end": 3190.1,
+      "text": "把他按键",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3190.1,
+      "end": 3191.26,
+      "text": "暂停掉",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3191.26,
+      "end": 3191.66,
+      "text": "暂停掉之后呢",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3191.66,
+      "end": 3192.26,
+      "text": "这边就防复不了了",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3192.9,
+      "end": 3193.2200000000003,
+      "text": "哦",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 3193.2200000000003,
+      "end": 3194.62,
+      "text": "现在也没有了啊",
+      "reasons": [
+        "avg_logprob=-1.49"
+      ]
+    },
+    {
+      "start": 5120.18,
+      "end": 5121.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5121.18,
+      "end": 5122.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5122.18,
+      "end": 5123.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5123.18,
+      "end": 5124.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5124.18,
+      "end": 5126.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5126.18,
+      "end": 5127.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5127.18,
+      "end": 5128.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5128.18,
+      "end": 5129.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    },
+    {
+      "start": 5129.18,
+      "end": 5130.18,
+      "text": "行",
+      "reasons": [
+        "compression=5.14"
+      ]
+    }
+  ]
+}

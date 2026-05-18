@@ -1,0 +1,269 @@
+{
+  "segment_count": 4943,
+  "suspicious_count": 255,
+  "suspicious": [
+    {
+      "start": 510.2,
+      "end": 513.2,
+      "text": "我看你们的这个打减了。",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 513.2,
+      "end": 514.2,
+      "text": "哎。",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 514.2,
+      "end": 518.2,
+      "text": "你这里面这是搞什么飞架子。",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 518.2,
+      "end": 519.2,
+      "text": "哈哈。",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 519.2,
+      "end": 521.2,
+      "text": "搞我是吧。",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 521.2,
+      "end": 523.2,
+      "text": "哎。",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 523.2,
+      "end": 524.2,
+      "text": "等一下啊。",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 960.2,
+      "end": 962.2,
+      "text": "这是我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 962.2,
+      "end": 963.2,
+      "text": "在这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 963.2,
+      "end": 964.2,
+      "text": "我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 964.2,
+      "end": 965.2,
+      "text": "我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 965.2,
+      "end": 966.2,
+      "text": "更多的。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 966.2,
+      "end": 967.2,
+      "text": "他在这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 967.2,
+      "end": 968.2,
+      "text": "在这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 968.2,
+      "end": 969.2,
+      "text": "是我们的那种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 969.2,
+      "end": 970.2,
+      "text": "我们的这些方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 970.2,
+      "end": 971.2,
+      "text": "看这个方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 971.2,
+      "end": 972.2,
+      "text": "好了。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 972.2,
+      "end": 973.2,
+      "text": "好。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 973.2,
+      "end": 974.2,
+      "text": "是我们的当时。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 974.2,
+      "end": 975.2,
+      "text": "我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 975.2,
+      "end": 976.2,
+      "text": "所以。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 976.2,
+      "end": 977.2,
+      "text": "我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 977.2,
+      "end": 978.2,
+      "text": "我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 978.2,
+      "end": 979.2,
+      "text": "我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 979.2,
+      "end": 981.2,
+      "text": "我们的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 981.2,
+      "end": 982.2,
+      "text": "的这种方法要去看。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 982.2,
+      "end": 983.2,
+      "text": "实际。",
+      "reasons": [
+        "avg_logprob=-0.98",
+        "compression=3.91"
+      ]
+    },
+    {
+      "start": 1490.32,
+      "end": 1492.32,
+      "text": "这",
+      "reasons": [
+        "compression=3.07"
+      ]
+    },
+    {
+      "start": 1492.32,
+      "end": 1493.32,
+      "text": "那",
+      "reasons": [
+        "compression=3.07"
+      ]
+    }
+  ],
+  "existing_subtitle": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查.字幕.ai-zh.ass",
+  "ass_similarity": 0.74425
+}

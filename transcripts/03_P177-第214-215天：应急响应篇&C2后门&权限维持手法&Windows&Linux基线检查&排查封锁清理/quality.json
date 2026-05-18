@@ -1,0 +1,250 @@
+{
+  "segment_count": 6022,
+  "suspicious_count": 133,
+  "suspicious": [
+    {
+      "start": 3653.46,
+      "end": 3654.24,
+      "text": "你这牙根就没有关心过任何问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3654.5,
+      "end": 3655.0,
+      "text": "所以就死都不懂",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3655.2599999999998,
+      "end": 3655.7799999999997,
+      "text": "知道吧",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3656.2799999999997,
+      "end": 3657.56,
+      "text": "你这牙根就没有关心过任何问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3657.8199999999997,
+      "end": 3658.8399999999997,
+      "text": "所以就死都不懂",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3659.1,
+      "end": 3659.8599999999997,
+      "text": "知道吧",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3660.12,
+      "end": 3660.3799999999997,
+      "text": "你这牙根就没有关心过任何问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3660.64,
+      "end": 3660.8999999999996,
+      "text": "你知道吗",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3661.14,
+      "end": 3661.66,
+      "text": "你这牙根就没有关心过任何问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3661.9199999999996,
+      "end": 3662.18,
+      "text": "所以就死都不懂",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3662.4199999999996,
+      "end": 3663.46,
+      "text": "知道吧",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3663.7,
+      "end": 3663.96,
+      "text": "你这牙根就没有关心过任何问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3664.22,
+      "end": 3665.5,
+      "text": "你这牙根就没有关心过任何",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3665.5,
+      "end": 3666.2599999999998,
+      "text": "你这牙根就没有关心的问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3666.52,
+      "end": 3667.04,
+      "text": "你这牙根就没有关心过任何问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3667.04,
+      "end": 3667.54,
+      "text": "你这根牙根就没有关心的问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 3667.54,
+      "end": 3668.58,
+      "text": "你这根牙根就没有关心过任何问题",
+      "reasons": [
+        "compression=4.32"
+      ]
+    },
+    {
+      "start": 4138.94,
+      "end": 4144.82,
+      "text": "这东西还搞快一点是",
+      "reasons": [
+        "avg_logprob=-0.90"
+      ]
+    },
+    {
+      "start": 4144.82,
+      "end": 4145.08,
+      "text": "啊",
+      "reasons": [
+        "avg_logprob=-0.90"
+      ]
+    },
+    {
+      "start": 4145.08,
+      "end": 4145.599999999999,
+      "text": "你不准备搞的啦",
+      "reasons": [
+        "avg_logprob=-0.90"
+      ]
+    },
+    {
+      "start": 4146.099999999999,
+      "end": 4146.62,
+      "text": "你妈的",
+      "reasons": [
+        "avg_logprob=-0.90"
+      ]
+    },
+    {
+      "start": 4146.62,
+      "end": 4147.639999999999,
+      "text": "先给它删掉",
+      "reasons": [
+        "avg_logprob=-0.90"
+      ]
+    },
+    {
+      "start": 4147.64,
+      "end": 4149.68,
+      "text": "怎么还没东西呢",
+      "reasons": [
+        "avg_logprob=-1.00"
+      ]
+    },
+    {
+      "start": 4157.86,
+      "end": 4159.9,
+      "text": "好有了开始东西了",
+      "reasons": [
+        "avg_logprob=-0.96"
+      ]
+    },
+    {
+      "start": 4159.9,
+      "end": 4160.679999999999,
+      "text": "好呢",
+      "reasons": [
+        "avg_logprob=-0.96"
+      ]
+    },
+    {
+      "start": 4160.679999999999,
+      "end": 4161.7,
+      "text": "看没了",
+      "reasons": [
+        "avg_logprob=-0.96"
+      ]
+    },
+    {
+      "start": 5195.3,
+      "end": 5196.58,
+      "text": "现在我们要不要估计",
+      "reasons": [
+        "avg_logprob=-0.93",
+        "compression=5.32"
+      ]
+    },
+    {
+      "start": 5196.84,
+      "end": 5198.12,
+      "text": "这个是什么的",
+      "reasons": [
+        "avg_logprob=-0.93",
+        "compression=5.32"
+      ]
+    },
+    {
+      "start": 5198.88,
+      "end": 5199.66,
+      "text": "但是我们现在要往的",
+      "reasons": [
+        "avg_logprob=-0.93",
+        "compression=5.32"
+      ]
+    },
+    {
+      "start": 5199.900000000001,
+      "end": 5200.16,
+      "text": "我们应该够",
+      "reasons": [
+        "avg_logprob=-0.93",
+        "compression=5.32"
+      ]
+    }
+  ]
+}

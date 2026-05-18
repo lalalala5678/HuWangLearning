@@ -1,0 +1,253 @@
+{
+  "segment_count": 5459,
+  "suspicious_count": 53,
+  "suspicious": [
+    {
+      "start": 1461.38,
+      "end": 1461.64,
+      "text": "bboa",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1464.7,
+      "end": 1465.74,
+      "text": "upload domo",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1467.0200000000002,
+      "end": 1467.22,
+      "text": "还有这个sif",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1467.2600000000002,
+      "end": 1467.66,
+      "text": "sif",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1467.66,
+      "end": 1467.98,
+      "text": "wb",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1468.0400000000002,
+      "end": 1469.3200000000002,
+      "text": "是吧",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1469.8200000000002,
+      "end": 1470.0800000000002,
+      "text": "manage",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1472.38,
+      "end": 1472.9,
+      "text": "暗号",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1473.16,
+      "end": 1473.92,
+      "text": "w",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1473.92,
+      "end": 1475.46,
+      "text": "jfins",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1477.0,
+      "end": 1477.5,
+      "text": "你是说",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1477.7600000000002,
+      "end": 1478.5400000000002,
+      "text": "还有个roote呢",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1479.0400000000002,
+      "end": 1479.8200000000002,
+      "text": "怎么没写上去啊",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1479.8200000000002,
+      "end": 1481.6000000000001,
+      "text": "root其实就是在跟着这个意思",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1483.14,
+      "end": 1483.4,
+      "text": "所以呢",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1483.66,
+      "end": 1484.16,
+      "text": "刚好对应上了",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1484.68,
+      "end": 1485.44,
+      "text": "没有其他的",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 2846.18,
+      "end": 2847.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2847.18,
+      "end": 2848.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2848.18,
+      "end": 2849.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2849.18,
+      "end": 2850.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2850.18,
+      "end": 2851.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2851.18,
+      "end": 2852.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2852.18,
+      "end": 2853.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2853.18,
+      "end": 2854.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2854.18,
+      "end": 2855.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2855.18,
+      "end": 2856.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2856.18,
+      "end": 2857.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2857.18,
+      "end": 2858.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    },
+    {
+      "start": 2858.18,
+      "end": 2859.18,
+      "text": "港区",
+      "reasons": [
+        "compression=9.67"
+      ]
+    }
+  ],
+  "removed_hallucinations": [
+    {
+      "start": 4168.18,
+      "end": 4170.18,
+      "text": "这个这个这个这个这个这个"
+    }
+  ]
+}

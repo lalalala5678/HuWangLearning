@@ -1,0 +1,248 @@
+{
+  "segment_count": 5681,
+  "suspicious_count": 180,
+  "suspicious": [
+    {
+      "start": 263.98,
+      "end": 265.98,
+      "text": "来说了。我们是什么呢?",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 265.98,
+      "end": 267.98,
+      "text": "183天。",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 267.98,
+      "end": 281.98,
+      "text": "193天。Windows的。这个项目。",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 281.98,
+      "end": 283.98,
+      "text": "195天。Linux的。这个项目。",
+      "reasons": [
+        "avg_logprob=-1.19"
+      ]
+    },
+    {
+      "start": 1932.28,
+      "end": 1933.3,
+      "text": "对吧",
+      "reasons": [
+        "avg_logprob=-2.31"
+      ]
+    },
+    {
+      "start": 2107.92,
+      "end": 2108.82,
+      "text": "看起来",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2108.82,
+      "end": 2109.04,
+      "text": "我怎么说",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2109.12,
+      "end": 2109.9,
+      "text": "我来说",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2113.8,
+      "end": 2114.2400000000002,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2114.32,
+      "end": 2115.02,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2115.08,
+      "end": 2115.56,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2115.56,
+      "end": 2115.86,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2116.12,
+      "end": 2116.76,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2117.14,
+      "end": 2117.44,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2117.9,
+      "end": 2118.42,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2118.6800000000003,
+      "end": 2119.2200000000003,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2119.44,
+      "end": 2121.08,
+      "text": "我去",
+      "reasons": [
+        "avg_logprob=-2.17"
+      ]
+    },
+    {
+      "start": 2177.4,
+      "end": 2180.2200000000003,
+      "text": "回答",
+      "reasons": [
+        "compression=7.11"
+      ]
+    },
+    {
+      "start": 2180.2200000000003,
+      "end": 2180.7200000000003,
+      "text": "回答呀",
+      "reasons": [
+        "compression=7.11"
+      ]
+    },
+    {
+      "start": 2180.7200000000003,
+      "end": 2182.62,
+      "text": "封厨",
+      "reasons": [
+        "compression=7.11"
+      ]
+    },
+    {
+      "start": 2182.62,
+      "end": 2183.1,
+      "text": "封厨",
+      "reasons": [
+        "compression=7.11"
+      ]
+    },
+    {
+      "start": 2183.1,
+      "end": 2184.0,
+      "text": "都是封厨啊",
+      "reasons": [
+        "compression=7.11"
+      ]
+    },
+    {
+      "start": 2184.0,
+      "end": 2185.8,
+      "text": "你们说封炉呢",
+      "reasons": [
+        "compression=7.11"
+      ]
+    },
+    {
+      "start": 2185.8,
+      "end": 2188.6600000000003,
+      "text": "都一说熟都跟他说熟",
+      "reasons": [
+        "compression=7.11"
+      ]
+    },
+    {
+      "start": 2547.02,
+      "end": 2550.38,
+      "text": "同樣式的BottingPayload指向這個IP地址四個一端口",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 2550.38,
+      "end": 2552.62,
+      "text": "生成為1.ef文件",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 2559.12,
+      "end": 2560.12,
+      "text": "注意",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 2565.82,
+      "end": 2569.12,
+      "text": "生存出來之後呢 將這個文件給它撈出來",
+      "reasons": [
+        "avg_logprob=-0.92"
+      ]
+    },
+    {
+      "start": 3224.32,
+      "end": 3227.32,
+      "text": "還有一張圖",
+      "reasons": [
+        "avg_logprob=-1.39"
+      ]
+    },
+    {
+      "start": 3227.32,
+      "end": 3229.32,
+      "text": "這個",
+      "reasons": [
+        "avg_logprob=-1.39"
+      ]
+    }
+  ],
+  "existing_subtitle": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P181-第222-223天：应急响应篇&Rookit后门&进程提取&网络发现&隐藏技术&Linux杀毒&OpenArk.字幕.ai-zh.ass",
+  "ass_similarity": 0.6997
+}

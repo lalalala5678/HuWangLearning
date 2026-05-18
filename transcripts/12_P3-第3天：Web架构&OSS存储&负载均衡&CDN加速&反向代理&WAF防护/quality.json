@@ -1,0 +1,237 @@
+{
+  "segment_count": 2551,
+  "suspicious_count": 28,
+  "suspicious": [
+    {
+      "start": 2091.5,
+      "end": 2093.1,
+      "text": "哦",
+      "reasons": [
+        "avg_logprob=-2.32"
+      ]
+    },
+    {
+      "start": 2093.1,
+      "end": 2108.6,
+      "text": "是",
+      "reasons": [
+        "avg_logprob=-2.32"
+      ]
+    },
+    {
+      "start": 3615.68,
+      "end": 3617.68,
+      "text": "我就随便找个网站后台了",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3617.68,
+      "end": 3618.68,
+      "text": "那这是个学校的网站后台",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3618.68,
+      "end": 3619.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3619.68,
+      "end": 3620.68,
+      "text": "这是个学校的网站后台",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3620.68,
+      "end": 3621.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3621.68,
+      "end": 3624.68,
+      "text": "这是个学校的网站后台啊",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3624.68,
+      "end": 3626.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3626.68,
+      "end": 3628.68,
+      "text": "这是个学校的网站后台啊",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3628.68,
+      "end": 3629.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3629.68,
+      "end": 3630.68,
+      "text": "这是个学校的网站后台啊",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3630.68,
+      "end": 3631.68,
+      "text": "就是说",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3631.68,
+      "end": 3632.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3632.68,
+      "end": 3633.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3633.68,
+      "end": 3634.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3634.68,
+      "end": 3635.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3635.68,
+      "end": 3636.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3636.68,
+      "end": 3637.18,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3637.68,
+      "end": 3638.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3638.68,
+      "end": 3639.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3639.68,
+      "end": 3640.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3640.68,
+      "end": 3641.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3641.68,
+      "end": 3642.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3642.68,
+      "end": 3643.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3643.68,
+      "end": 3644.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 3644.68,
+      "end": 3645.68,
+      "text": "对不对",
+      "reasons": [
+        "compression=3.85"
+      ]
+    },
+    {
+      "start": 4976.94,
+      "end": 5006.919999999999,
+      "text": "打贝",
+      "reasons": [
+        "avg_logprob=-2.38"
+      ]
+    }
+  ],
+  "removed_hallucinations": [
+    {
+      "start": 4946.94,
+      "end": 4976.94,
+      "text": ""
+    }
+  ]
+}

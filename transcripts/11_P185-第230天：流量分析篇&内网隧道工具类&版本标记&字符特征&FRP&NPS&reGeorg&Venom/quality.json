@@ -1,0 +1,255 @@
+{
+  "segment_count": 2679,
+  "suspicious_count": 77,
+  "suspicious": [
+    {
+      "start": 2830.22,
+      "end": 2834.1,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-1.31"
+      ]
+    },
+    {
+      "start": 3010.1,
+      "end": 3012.1,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-1.98"
+      ]
+    },
+    {
+      "start": 3025.44,
+      "end": 3027.44,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-1.98"
+      ]
+    },
+    {
+      "start": 3027.44,
+      "end": 3029.56,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-1.98"
+      ]
+    },
+    {
+      "start": 3097.74,
+      "end": 3100.62,
+      "text": "只要把这边放在水壁里面",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3100.62,
+      "end": 3102.2999999999997,
+      "text": "再放下",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3102.4199999999996,
+      "end": 3103.7799999999997,
+      "text": "这边就说",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3103.7799999999997,
+      "end": 3105.2999999999997,
+      "text": "这个我怕别放了",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3105.2999999999997,
+      "end": 3106.4399999999996,
+      "text": "但是我怕我怕你会放在那里",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3106.4399999999996,
+      "end": 3107.3799999999997,
+      "text": "这边就会放在那里",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3107.3799999999997,
+      "end": 3108.12,
+      "text": "我怕我怕你会放上我",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3108.12,
+      "end": 3109.2999999999997,
+      "text": "它是因为我怕你一样",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3109.2999999999997,
+      "end": 3110.62,
+      "text": "这边就会放在那里",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3110.62,
+      "end": 3112.9799999999996,
+      "text": "就会放在那里",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3112.9799999999996,
+      "end": 3113.3599999999997,
+      "text": "但我怕你会放在那里",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3113.3599999999997,
+      "end": 3114.2999999999997,
+      "text": "这边不停",
+      "reasons": [
+        "avg_logprob=-2.35"
+      ]
+    },
+    {
+      "start": 3114.3,
+      "end": 3116.3,
+      "text": "按摩",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 3137.3,
+      "end": 3139.3,
+      "text": "安全支柱開了呀",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 3139.3,
+      "end": 3142.3,
+      "text": "狗機把外星人打不開了呀",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 3354.3,
+      "end": 3356.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3356.3,
+      "end": 3360.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3360.3,
+      "end": 3362.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3362.3,
+      "end": 3364.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3364.3,
+      "end": 3366.3,
+      "text": "我應該按摩",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3366.3,
+      "end": 3367.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3367.3,
+      "end": 3368.3,
+      "text": "大部分",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3368.3,
+      "end": 3369.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3369.3,
+      "end": 3370.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3370.3,
+      "end": 3371.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    },
+    {
+      "start": 3372.3,
+      "end": 3373.3,
+      "text": "好",
+      "reasons": [
+        "avg_logprob=-1.43"
+      ]
+    }
+  ],
+  "removed_hallucinations": [
+    {
+      "start": 2945.1,
+      "end": 2946.1,
+      "text": "改改改改改改"
+    }
+  ],
+  "existing_subtitle": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P185-第230天：流量分析篇&内网隧道工具类&版本标记&字符特征&FRP&NPS&reGeorg&Venom.字幕.ai-zh.ass",
+  "ass_similarity": 0.7853217699299424
+}

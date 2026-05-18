@@ -1,0 +1,258 @@
+{
+  "segment_count": 5835,
+  "suspicious_count": 67,
+  "suspicious": [
+    {
+      "start": 944.06,
+      "end": 944.9399999999999,
+      "text": "我删删了",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 945.5999999999999,
+      "end": 946.56,
+      "text": "我才知道",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 951.2199999999999,
+      "end": 951.76,
+      "text": "我拿到他的剪刀了",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 951.8399999999999,
+      "end": 953.04,
+      "text": "我看这个人生死了",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 954.3199999999999,
+      "end": 955.3199999999999,
+      "text": "我说我的天啊",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 956.0999999999999,
+      "end": 957.1999999999999,
+      "text": "我已经没人生死了",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 959.1199999999999,
+      "end": 959.9399999999999,
+      "text": "不是",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 959.9399999999999,
+      "end": 960.6199999999999,
+      "text": "我把这些人生死了",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 961.3399999999999,
+      "end": 962.7399999999999,
+      "text": "他在这个人生死了",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 963.0,
+      "end": 963.5999999999999,
+      "text": "我可以接受到",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 963.8599999999999,
+      "end": 964.52,
+      "text": "我得到",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 965.02,
+      "end": 965.68,
+      "text": "对",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 966.0799999999999,
+      "end": 966.76,
+      "text": "很久",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 966.9399999999999,
+      "end": 968.38,
+      "text": "我把这些人生死了",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 968.9399999999999,
+      "end": 970.66,
+      "text": "我可以接受到",
+      "reasons": [
+        "avg_logprob=-2.98"
+      ]
+    },
+    {
+      "start": 2814.66,
+      "end": 2817.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2817.66,
+      "end": 2818.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2818.66,
+      "end": 2819.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2819.66,
+      "end": 2820.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2820.66,
+      "end": 2821.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2821.66,
+      "end": 2822.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2822.66,
+      "end": 2823.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2823.66,
+      "end": 2824.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2824.66,
+      "end": 2825.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2825.66,
+      "end": 2826.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2826.66,
+      "end": 2827.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2827.66,
+      "end": 2828.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2828.66,
+      "end": 2829.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2829.66,
+      "end": 2830.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    },
+    {
+      "start": 2830.66,
+      "end": 2831.66,
+      "text": "失败",
+      "reasons": [
+        "compression=6.33"
+      ]
+    }
+  ],
+  "removed_hallucinations": [
+    {
+      "start": 1300.66,
+      "end": 1330.66,
+      "text": ""
+    },
+    {
+      "start": 6989.400000000001,
+      "end": 6990.18,
+      "text": "这个这个这个这个这个这个"
+    }
+  ]
+}

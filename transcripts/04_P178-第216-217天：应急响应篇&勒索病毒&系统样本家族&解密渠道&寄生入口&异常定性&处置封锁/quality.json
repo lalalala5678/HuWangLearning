@@ -1,0 +1,246 @@
+{
+  "segment_count": 5089,
+  "suspicious_count": 177,
+  "suspicious": [
+    {
+      "start": 811.82,
+      "end": 812.1400000000001,
+      "text": "平时,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 812.1400000000001,
+      "end": 812.36,
+      "text": "尽管,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 812.36,
+      "end": 812.7600000000001,
+      "text": "所以,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 812.7600000000001,
+      "end": 813.2600000000001,
+      "text": "应该是,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 813.2600000000001,
+      "end": 817.5,
+      "text": "因为这些人的电脑和东西,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 817.5,
+      "end": 819.44,
+      "text": "比较核心,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 819.44,
+      "end": 822.0400000000001,
+      "text": "只要勒索了,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 822.0400000000001,
+      "end": 823.58,
+      "text": "八九不离十,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 823.58,
+      "end": 824.24,
+      "text": "对吧,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 824.24,
+      "end": 825.58,
+      "text": "可能就会支付赎金,",
+      "reasons": [
+        "avg_logprob=-1.29"
+      ]
+    },
+    {
+      "start": 1421.58,
+      "end": 1424.58,
+      "text": "好这个就是那手病毒的那个程序啊",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1424.58,
+      "end": 1425.9399999999998,
+      "text": "一旦用了",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1425.9399999999998,
+      "end": 1426.58,
+      "text": "一旦用了",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1426.58,
+      "end": 1427.58,
+      "text": "一个手机的就是这些人",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1427.58,
+      "end": 1428.58,
+      "text": "就这个是必须购物的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1428.58,
+      "end": 1429.58,
+      "text": "那些人能够克制的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1429.58,
+      "end": 1430.58,
+      "text": "用了这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1430.58,
+      "end": 1431.58,
+      "text": "那个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1431.58,
+      "end": 1432.58,
+      "text": "这些人会有的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1432.58,
+      "end": 1432.9399999999998,
+      "text": "但是这个有些什么",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1432.9399999999998,
+      "end": 1433.58,
+      "text": "用了这个软件的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1433.58,
+      "end": 1434.58,
+      "text": "这个是这个",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1434.58,
+      "end": 1435.58,
+      "text": "你这个用了这个",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1435.58,
+      "end": 1436.58,
+      "text": "这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1436.58,
+      "end": 1437.58,
+      "text": "这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1437.58,
+      "end": 1438.58,
+      "text": "这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1438.58,
+      "end": 1439.58,
+      "text": "这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1439.58,
+      "end": 1440.58,
+      "text": "这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1440.58,
+      "end": 1441.58,
+      "text": "这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    },
+    {
+      "start": 1441.58,
+      "end": 1442.58,
+      "text": "这个手机的",
+      "reasons": [
+        "avg_logprob=-1.16"
+      ]
+    }
+  ]
+}

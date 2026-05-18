@@ -1,0 +1,247 @@
+{
+  "segment_count": 3413,
+  "suspicious_count": 61,
+  "suspicious": [
+    {
+      "start": 771.4,
+      "end": 801.4,
+      "text": "NCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCn",
+      "reasons": [
+        "compression=17.00",
+        "possible repetition"
+      ]
+    },
+    {
+      "start": 2694.6,
+      "end": 2695.94,
+      "text": "权限",
+      "reasons": [
+        "avg_logprob=-1.27"
+      ]
+    },
+    {
+      "start": 2695.94,
+      "end": 2697.14,
+      "text": "那",
+      "reasons": [
+        "avg_logprob=-1.27"
+      ]
+    },
+    {
+      "start": 2697.14,
+      "end": 2697.94,
+      "text": "权限",
+      "reasons": [
+        "avg_logprob=-1.27"
+      ]
+    },
+    {
+      "start": 2697.94,
+      "end": 2698.94,
+      "text": "权限",
+      "reasons": [
+        "avg_logprob=-1.27"
+      ]
+    },
+    {
+      "start": 2698.94,
+      "end": 2699.46,
+      "text": "权限",
+      "reasons": [
+        "avg_logprob=-1.27"
+      ]
+    },
+    {
+      "start": 2699.46,
+      "end": 2700.16,
+      "text": "权限",
+      "reasons": [
+        "avg_logprob=-1.27"
+      ]
+    },
+    {
+      "start": 3485.46,
+      "end": 3486.46,
+      "text": "这里它五66没开",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3486.46,
+      "end": 3487.46,
+      "text": "说明没有资金成功啊",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3487.46,
+      "end": 3488.46,
+      "text": "刚才是什么情况",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3488.46,
+      "end": 3489.46,
+      "text": "先把这个关掉",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3489.46,
+      "end": 3490.46,
+      "text": "老师年年年年年年",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3490.46,
+      "end": 3491.46,
+      "text": "没有个鬼啊呢",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3510.46,
+      "end": 3511.46,
+      "text": "哎有个包车啊",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3511.46,
+      "end": 3512.46,
+      "text": "在这里包了个车啊",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3512.46,
+      "end": 3513.46,
+      "text": "这个车啊",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3513.46,
+      "end": 3514.46,
+      "text": "的车能有什么车能有什么车",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 5309.46,
+      "end": 5311.46,
+      "text": "咱们摆得没有",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5311.46,
+      "end": 5312.46,
+      "text": "在擠上",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5312.46,
+      "end": 5313.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5313.46,
+      "end": 5314.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5314.46,
+      "end": 5315.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5315.46,
+      "end": 5316.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5316.46,
+      "end": 5317.46,
+      "text": "这回事",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5317.46,
+      "end": 5318.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5318.46,
+      "end": 5319.46,
+      "text": "这回事",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5319.46,
+      "end": 5320.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5320.46,
+      "end": 5321.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5321.46,
+      "end": 5322.46,
+      "text": "这个",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    },
+    {
+      "start": 5322.46,
+      "end": 5323.46,
+      "text": "看着",
+      "reasons": [
+        "avg_logprob=-1.30"
+      ]
+    }
+  ]
+}

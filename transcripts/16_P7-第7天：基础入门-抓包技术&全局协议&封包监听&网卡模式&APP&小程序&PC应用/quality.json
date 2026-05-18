@@ -1,0 +1,158 @@
+{
+  "segment_count": 2182,
+  "suspicious_count": 19,
+  "suspicious": [
+    {
+      "start": 147.78,
+      "end": 152.38,
+      "text": "把这个APP的窗口给他搞小一点吧",
+      "reasons": [
+        "avg_logprob=-1.08"
+      ]
+    },
+    {
+      "start": 152.9,
+      "end": 154.18,
+      "text": "手机模式",
+      "reasons": [
+        "avg_logprob=-1.08"
+      ]
+    },
+    {
+      "start": 1596.92,
+      "end": 1597.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1601.92,
+      "end": 1602.42,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1602.92,
+      "end": 1603.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1610.92,
+      "end": 1611.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1612.92,
+      "end": 1613.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1614.92,
+      "end": 1615.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1616.92,
+      "end": 1617.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1618.92,
+      "end": 1619.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1620.92,
+      "end": 1621.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 1622.92,
+      "end": 1623.92,
+      "text": "嗯",
+      "reasons": [
+        "avg_logprob=-0.98"
+      ]
+    },
+    {
+      "start": 4511.34,
+      "end": 4521.64,
+      "text": "轻人和外信和他们们互相抓",
+      "reasons": [
+        "avg_logprob=-1.57"
+      ]
+    },
+    {
+      "start": 4521.64,
+      "end": 4522.14,
+      "text": "啥意思啊",
+      "reasons": [
+        "avg_logprob=-1.57"
+      ]
+    },
+    {
+      "start": 4593.54,
+      "end": 4595.54,
+      "text": "我就说这一期看",
+      "reasons": [
+        "avg_logprob=-1.12"
+      ]
+    },
+    {
+      "start": 4595.54,
+      "end": 4596.54,
+      "text": "裤子",
+      "reasons": [
+        "avg_logprob=-1.12"
+      ]
+    },
+    {
+      "start": 4596.54,
+      "end": 4600.54,
+      "text": "这一期看",
+      "reasons": [
+        "avg_logprob=-1.12"
+      ]
+    },
+    {
+      "start": 4600.54,
+      "end": 4602.54,
+      "text": "这期看",
+      "reasons": [
+        "avg_logprob=-1.12"
+      ]
+    },
+    {
+      "start": 4602.54,
+      "end": 4608.54,
+      "text": "这期看",
+      "reasons": [
+        "avg_logprob=-1.12"
+      ]
+    }
+  ]
+}

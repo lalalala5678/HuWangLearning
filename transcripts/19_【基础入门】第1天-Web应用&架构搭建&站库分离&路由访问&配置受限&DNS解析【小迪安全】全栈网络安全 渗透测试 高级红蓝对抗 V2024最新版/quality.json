@@ -1,0 +1,246 @@
+{
+  "segment_count": 2930,
+  "suspicious_count": 65,
+  "suspicious": [
+    {
+      "start": 1015.46,
+      "end": 1017.46,
+      "text": "可以认定。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1017.46,
+      "end": 1018.46,
+      "text": "这是这个问题。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1018.46,
+      "end": 1019.46,
+      "text": "这是一个问题。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1019.46,
+      "end": 1021.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1021.46,
+      "end": 1022.46,
+      "text": "我可以认为这个问题。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1022.46,
+      "end": 1023.46,
+      "text": "如果说你个问题的问题。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1023.46,
+      "end": 1024.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1024.46,
+      "end": 1025.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1025.46,
+      "end": 1026.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1026.46,
+      "end": 1027.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1027.46,
+      "end": 1028.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1028.46,
+      "end": 1029.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1029.46,
+      "end": 1030.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1030.46,
+      "end": 1031.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 1031.46,
+      "end": 1033.46,
+      "text": "你能理解一下。",
+      "reasons": [
+        "compression=3.24"
+      ]
+    },
+    {
+      "start": 2440.18,
+      "end": 2442.18,
+      "text": "重新再重新再重新再起用这个",
+      "reasons": [
+        "compression=15.71"
+      ]
+    },
+    {
+      "start": 3236.58,
+      "end": 3237.58,
+      "text": "打准备看一下啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3237.58,
+      "end": 3238.58,
+      "text": "我们看一下啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3238.58,
+      "end": 3239.58,
+      "text": "我们看一下啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3239.58,
+      "end": 3240.58,
+      "text": "这个啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3240.58,
+      "end": 3241.58,
+      "text": "这个啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3241.58,
+      "end": 3242.58,
+      "text": "这个啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3242.58,
+      "end": 3243.58,
+      "text": "这个啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3243.58,
+      "end": 3244.58,
+      "text": "这一套就是啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3244.58,
+      "end": 3245.58,
+      "text": "的啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3245.58,
+      "end": 3246.58,
+      "text": "这一套就是啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3246.58,
+      "end": 3247.58,
+      "text": "只向这个例子",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3247.58,
+      "end": 3248.58,
+      "text": "这要不要搞错了啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3248.58,
+      "end": 3249.58,
+      "text": "只向这个例子",
+      "reasons": [
+        "compression=5.15"
+      ]
+    },
+    {
+      "start": 3249.58,
+      "end": 3250.58,
+      "text": "这要不要搞错了啊",
+      "reasons": [
+        "compression=5.15"
+      ]
+    }
+  ]
+}

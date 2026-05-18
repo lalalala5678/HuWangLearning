@@ -1,0 +1,253 @@
+{
+  "segment_count": 2741,
+  "suspicious_count": 43,
+  "suspicious": [
+    {
+      "start": 3126.86,
+      "end": 3127.86,
+      "text": "小转马上",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3127.86,
+      "end": 3128.86,
+      "text": "这",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3128.86,
+      "end": 3129.86,
+      "text": "看行不行",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3129.86,
+      "end": 3131.86,
+      "text": "还是转",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3131.86,
+      "end": 3132.86,
+      "text": "骗的",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3132.86,
+      "end": 3133.86,
+      "text": "看行不行",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3134.86,
+      "end": 3135.86,
+      "text": "还是转",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3135.86,
+      "end": 3136.86,
+      "text": "骗的",
+      "reasons": [
+        "avg_logprob=-1.03"
+      ]
+    },
+    {
+      "start": 3237.86,
+      "end": 3238.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3238.86,
+      "end": 3239.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3239.86,
+      "end": 3240.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3240.86,
+      "end": 3241.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3241.86,
+      "end": 3242.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3242.86,
+      "end": 3243.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3243.86,
+      "end": 3244.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3244.86,
+      "end": 3245.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3245.86,
+      "end": 3246.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3246.86,
+      "end": 3247.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3247.86,
+      "end": 3248.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3248.86,
+      "end": 3249.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3249.86,
+      "end": 3250.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3250.86,
+      "end": 3251.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 3251.86,
+      "end": 3252.86,
+      "text": "哎",
+      "reasons": [
+        "compression=3.21"
+      ]
+    },
+    {
+      "start": 4748.7,
+      "end": 4757.7,
+      "text": "好",
+      "reasons": [
+        "compression=2.86"
+      ]
+    },
+    {
+      "start": 4757.7,
+      "end": 4758.7,
+      "text": "好",
+      "reasons": [
+        "compression=2.86"
+      ]
+    },
+    {
+      "start": 4758.7,
+      "end": 4759.7,
+      "text": "好",
+      "reasons": [
+        "compression=2.86"
+      ]
+    },
+    {
+      "start": 4759.7,
+      "end": 4761.7,
+      "text": "嗯",
+      "reasons": [
+        "compression=2.86"
+      ]
+    },
+    {
+      "start": 4761.7,
+      "end": 4762.7,
+      "text": "好",
+      "reasons": [
+        "compression=2.86"
+      ]
+    },
+    {
+      "start": 4762.7,
+      "end": 4763.7,
+      "text": "好",
+      "reasons": [
+        "compression=2.86"
+      ]
+    },
+    {
+      "start": 4763.7,
+      "end": 4765.7,
+      "text": "好",
+      "reasons": [
+        "compression=2.86"
+      ]
+    }
+  ],
+  "removed_hallucinations": [
+    {
+      "start": 5417.06,
+      "end": 5441.85,
+      "text": ""
+    }
+  ]
+}

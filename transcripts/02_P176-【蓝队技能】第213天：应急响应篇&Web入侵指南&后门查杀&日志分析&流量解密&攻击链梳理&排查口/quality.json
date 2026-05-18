@@ -1,0 +1,246 @@
+{
+  "segment_count": 2945,
+  "suspicious_count": 33,
+  "suspicious": [
+    {
+      "start": 2029.0,
+      "end": 2030.0,
+      "text": "这点点。",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 2030.0,
+      "end": 2031.0,
+      "text": "这点点。",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 2031.0,
+      "end": 2039.0,
+      "text": "是82还是89啊?",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 2039.0,
+      "end": 2041.0,
+      "text": "这个东口。",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 2041.0,
+      "end": 2043.0,
+      "text": "86。",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 2150.86,
+      "end": 2152.1400000000003,
+      "text": "你看这个啊",
+      "reasons": [
+        "avg_logprob=-0.88"
+      ]
+    },
+    {
+      "start": 2172.36,
+      "end": 2172.88,
+      "text": "这个呢是一个is的",
+      "reasons": [
+        "avg_logprob=-0.88"
+      ]
+    },
+    {
+      "start": 2411.26,
+      "end": 2412.0200000000004,
+      "text": "好那么的",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2412.28,
+      "end": 2412.3,
+      "text": "我要拍一个",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2412.3,
+      "end": 2412.86,
+      "text": "订阅一下",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2413.4,
+      "end": 2414.1200000000003,
+      "text": "因为我们可以演示一下",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2414.3,
+      "end": 2414.84,
+      "text": "这个问题",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2418.1600000000003,
+      "end": 2419.7000000000003,
+      "text": "哇那是1电机啊这款的",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2419.96,
+      "end": 2420.46,
+      "text": "来比例子",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2428.1600000000003,
+      "end": 2429.1800000000003,
+      "text": "这 quero'地址",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2430.2000000000003,
+      "end": 2430.7200000000003,
+      "text": "这块的意思",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 2432.0,
+      "end": 2432.4,
+      "text": "这是一个",
+      "reasons": [
+        "avg_logprob=-2.50"
+      ]
+    },
+    {
+      "start": 3030.86,
+      "end": 3031.38,
+      "text": "哎",
+      "reasons": [
+        "avg_logprob=-1.01"
+      ]
+    },
+    {
+      "start": 3031.38,
+      "end": 3031.88,
+      "text": "哎",
+      "reasons": [
+        "avg_logprob=-1.01"
+      ]
+    },
+    {
+      "start": 3031.88,
+      "end": 3032.9,
+      "text": "老师",
+      "reasons": [
+        "avg_logprob=-1.01"
+      ]
+    },
+    {
+      "start": 3032.9,
+      "end": 3033.6800000000003,
+      "text": "真想把个狗东西给",
+      "reasons": [
+        "avg_logprob=-1.01"
+      ]
+    },
+    {
+      "start": 3716.02,
+      "end": 3718.2,
+      "text": "因为你把这张招作儿竟然能够的",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3718.2,
+      "end": 3719.02,
+      "text": "我去看",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3719.02,
+      "end": 3720.1,
+      "text": "赶快",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3720.1,
+      "end": 3722.02,
+      "text": "然后怎么操作它呢",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3722.02,
+      "end": 3724.84,
+      "text": "重新新建个目录",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3724.84,
+      "end": 3726.2599999999998,
+      "text": "名字帮司制",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3726.2599999999998,
+      "end": 3727.02,
+      "text": "也叫R",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3727.02,
+      "end": 3728.02,
+      "text": "丢进来",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    },
+    {
+      "start": 3728.02,
+      "end": 3729.02,
+      "text": "命名成R",
+      "reasons": [
+        "avg_logprob=-1.42"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4867 @@
+[
+  {
+    "index": 1,
+    "name": "P10-第10天：HTTP数据包&Postman构造&请求方法&请求头修改&状态码判断.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P10-第10天：HTTP数据包&Postman构造&请求方法&请求头修改&状态码判断.mp4",
+    "output_dir": "transcripts\\01_P10-第10天：HTTP数据包&Postman构造&请求方法&请求头修改&状态码判断",
+    "audio": ".asr_cache\\audio\\01_P10-第10天：HTTP数据包&Postman构造&请求方法&请求头修改&状态码判断.wav",
+    "duration": 5441.8518125,
+    "quality": {
+      "segment_count": 2741,
+      "suspicious_count": 43,
+      "suspicious": [
+        {
+          "start": 3126.86,
+          "end": 3127.86,
+          "text": "小转马上",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3127.86,
+          "end": 3128.86,
+          "text": "这",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3128.86,
+          "end": 3129.86,
+          "text": "看行不行",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3129.86,
+          "end": 3131.86,
+          "text": "还是转",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3131.86,
+          "end": 3132.86,
+          "text": "骗的",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3132.86,
+          "end": 3133.86,
+          "text": "看行不行",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3134.86,
+          "end": 3135.86,
+          "text": "还是转",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3135.86,
+          "end": 3136.86,
+          "text": "骗的",
+          "reasons": [
+            "avg_logprob=-1.03"
+          ]
+        },
+        {
+          "start": 3237.86,
+          "end": 3238.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3238.86,
+          "end": 3239.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3239.86,
+          "end": 3240.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3240.86,
+          "end": 3241.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3241.86,
+          "end": 3242.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3242.86,
+          "end": 3243.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3243.86,
+          "end": 3244.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3244.86,
+          "end": 3245.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3245.86,
+          "end": 3246.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3246.86,
+          "end": 3247.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3247.86,
+          "end": 3248.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3248.86,
+          "end": 3249.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3249.86,
+          "end": 3250.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3250.86,
+          "end": 3251.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 3251.86,
+          "end": 3252.86,
+          "text": "哎",
+          "reasons": [
+            "compression=3.21"
+          ]
+        },
+        {
+          "start": 4748.7,
+          "end": 4757.7,
+          "text": "好",
+          "reasons": [
+            "compression=2.86"
+          ]
+        },
+        {
+          "start": 4757.7,
+          "end": 4758.7,
+          "text": "好",
+          "reasons": [
+            "compression=2.86"
+          ]
+        },
+        {
+          "start": 4758.7,
+          "end": 4759.7,
+          "text": "好",
+          "reasons": [
+            "compression=2.86"
+          ]
+        },
+        {
+          "start": 4759.7,
+          "end": 4761.7,
+          "text": "嗯",
+          "reasons": [
+            "compression=2.86"
+          ]
+        },
+        {
+          "start": 4761.7,
+          "end": 4762.7,
+          "text": "好",
+          "reasons": [
+            "compression=2.86"
+          ]
+        },
+        {
+          "start": 4762.7,
+          "end": 4763.7,
+          "text": "好",
+          "reasons": [
+            "compression=2.86"
+          ]
+        },
+        {
+          "start": 4763.7,
+          "end": 4765.7,
+          "text": "好",
+          "reasons": [
+            "compression=2.86"
+          ]
+        }
+      ],
+      "removed_hallucinations": [
+        {
+          "start": 5417.06,
+          "end": 5441.85,
+          "text": ""
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 01:51:18"
+  },
+  {
+    "index": 2,
+    "name": "P176-【蓝队技能】第213天：应急响应篇&Web入侵指南&后门查杀&日志分析&流量解密&攻击链梳理&排查口.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P176-【蓝队技能】第213天：应急响应篇&Web入侵指南&后门查杀&日志分析&流量解密&攻击链梳理&排查口.mp4",
+    "output_dir": "transcripts\\02_P176-【蓝队技能】第213天：应急响应篇&Web入侵指南&后门查杀&日志分析&流量解密&攻击链梳理&排查口",
+    "audio": ".asr_cache\\audio\\02_P176-【蓝队技能】第213天：应急响应篇&Web入侵指南&后门查杀&日志分析&流量解密&攻击链梳理&排查口.wav",
+    "duration": 6450.5034375,
+    "quality": {
+      "segment_count": 2945,
+      "suspicious_count": 33,
+      "suspicious": [
+        {
+          "start": 2029.0,
+          "end": 2030.0,
+          "text": "这点点。",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 2030.0,
+          "end": 2031.0,
+          "text": "这点点。",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 2031.0,
+          "end": 2039.0,
+          "text": "是82还是89啊?",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 2039.0,
+          "end": 2041.0,
+          "text": "这个东口。",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 2041.0,
+          "end": 2043.0,
+          "text": "86。",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 2150.86,
+          "end": 2152.1400000000003,
+          "text": "你看这个啊",
+          "reasons": [
+            "avg_logprob=-0.88"
+          ]
+        },
+        {
+          "start": 2172.36,
+          "end": 2172.88,
+          "text": "这个呢是一个is的",
+          "reasons": [
+            "avg_logprob=-0.88"
+          ]
+        },
+        {
+          "start": 2411.26,
+          "end": 2412.0200000000004,
+          "text": "好那么的",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2412.28,
+          "end": 2412.3,
+          "text": "我要拍一个",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2412.3,
+          "end": 2412.86,
+          "text": "订阅一下",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2413.4,
+          "end": 2414.1200000000003,
+          "text": "因为我们可以演示一下",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2414.3,
+          "end": 2414.84,
+          "text": "这个问题",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2418.1600000000003,
+          "end": 2419.7000000000003,
+          "text": "哇那是1电机啊这款的",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2419.96,
+          "end": 2420.46,
+          "text": "来比例子",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2428.1600000000003,
+          "end": 2429.1800000000003,
+          "text": "这 quero'地址",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2430.2000000000003,
+          "end": 2430.7200000000003,
+          "text": "这块的意思",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 2432.0,
+          "end": 2432.4,
+          "text": "这是一个",
+          "reasons": [
+            "avg_logprob=-2.50"
+          ]
+        },
+        {
+          "start": 3030.86,
+          "end": 3031.38,
+          "text": "哎",
+          "reasons": [
+            "avg_logprob=-1.01"
+          ]
+        },
+        {
+          "start": 3031.38,
+          "end": 3031.88,
+          "text": "哎",
+          "reasons": [
+            "avg_logprob=-1.01"
+          ]
+        },
+        {
+          "start": 3031.88,
+          "end": 3032.9,
+          "text": "老师",
+          "reasons": [
+            "avg_logprob=-1.01"
+          ]
+        },
+        {
+          "start": 3032.9,
+          "end": 3033.6800000000003,
+          "text": "真想把个狗东西给",
+          "reasons": [
+            "avg_logprob=-1.01"
+          ]
+        },
+        {
+          "start": 3716.02,
+          "end": 3718.2,
+          "text": "因为你把这张招作儿竟然能够的",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3718.2,
+          "end": 3719.02,
+          "text": "我去看",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3719.02,
+          "end": 3720.1,
+          "text": "赶快",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3720.1,
+          "end": 3722.02,
+          "text": "然后怎么操作它呢",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3722.02,
+          "end": 3724.84,
+          "text": "重新新建个目录",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3724.84,
+          "end": 3726.2599999999998,
+          "text": "名字帮司制",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3726.2599999999998,
+          "end": 3727.02,
+          "text": "也叫R",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3727.02,
+          "end": 3728.02,
+          "text": "丢进来",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        },
+        {
+          "start": 3728.02,
+          "end": 3729.02,
+          "text": "命名成R",
+          "reasons": [
+            "avg_logprob=-1.42"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 01:58:30"
+  },
+  {
+    "index": 3,
+    "name": "P177-第214-215天：应急响应篇&C2后门&权限维持手法&Windows&Linux基线检查&排查封锁清理.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P177-第214-215天：应急响应篇&C2后门&权限维持手法&Windows&Linux基线检查&排查封锁清理.mp4",
+    "output_dir": "transcripts\\03_P177-第214-215天：应急响应篇&C2后门&权限维持手法&Windows&Linux基线检查&排查封锁清理",
+    "audio": ".asr_cache\\audio\\03_P177-第214-215天：应急响应篇&C2后门&权限维持手法&Windows&Linux基线检查&排查封锁清理.wav",
+    "duration": 12842.608625,
+    "quality": {
+      "segment_count": 6022,
+      "suspicious_count": 133,
+      "suspicious": [
+        {
+          "start": 3653.46,
+          "end": 3654.24,
+          "text": "你这牙根就没有关心过任何问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3654.5,
+          "end": 3655.0,
+          "text": "所以就死都不懂",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3655.2599999999998,
+          "end": 3655.7799999999997,
+          "text": "知道吧",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3656.2799999999997,
+          "end": 3657.56,
+          "text": "你这牙根就没有关心过任何问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3657.8199999999997,
+          "end": 3658.8399999999997,
+          "text": "所以就死都不懂",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3659.1,
+          "end": 3659.8599999999997,
+          "text": "知道吧",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3660.12,
+          "end": 3660.3799999999997,
+          "text": "你这牙根就没有关心过任何问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3660.64,
+          "end": 3660.8999999999996,
+          "text": "你知道吗",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3661.14,
+          "end": 3661.66,
+          "text": "你这牙根就没有关心过任何问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3661.9199999999996,
+          "end": 3662.18,
+          "text": "所以就死都不懂",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3662.4199999999996,
+          "end": 3663.46,
+          "text": "知道吧",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3663.7,
+          "end": 3663.96,
+          "text": "你这牙根就没有关心过任何问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3664.22,
+          "end": 3665.5,
+          "text": "你这牙根就没有关心过任何",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3665.5,
+          "end": 3666.2599999999998,
+          "text": "你这牙根就没有关心的问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3666.52,
+          "end": 3667.04,
+          "text": "你这牙根就没有关心过任何问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3667.04,
+          "end": 3667.54,
+          "text": "你这根牙根就没有关心的问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 3667.54,
+          "end": 3668.58,
+          "text": "你这根牙根就没有关心过任何问题",
+          "reasons": [
+            "compression=4.32"
+          ]
+        },
+        {
+          "start": 4138.94,
+          "end": 4144.82,
+          "text": "这东西还搞快一点是",
+          "reasons": [
+            "avg_logprob=-0.90"
+          ]
+        },
+        {
+          "start": 4144.82,
+          "end": 4145.08,
+          "text": "啊",
+          "reasons": [
+            "avg_logprob=-0.90"
+          ]
+        },
+        {
+          "start": 4145.08,
+          "end": 4145.599999999999,
+          "text": "你不准备搞的啦",
+          "reasons": [
+            "avg_logprob=-0.90"
+          ]
+        },
+        {
+          "start": 4146.099999999999,
+          "end": 4146.62,
+          "text": "你妈的",
+          "reasons": [
+            "avg_logprob=-0.90"
+          ]
+        },
+        {
+          "start": 4146.62,
+          "end": 4147.639999999999,
+          "text": "先给它删掉",
+          "reasons": [
+            "avg_logprob=-0.90"
+          ]
+        },
+        {
+          "start": 4147.64,
+          "end": 4149.68,
+          "text": "怎么还没东西呢",
+          "reasons": [
+            "avg_logprob=-1.00"
+          ]
+        },
+        {
+          "start": 4157.86,
+          "end": 4159.9,
+          "text": "好有了开始东西了",
+          "reasons": [
+            "avg_logprob=-0.96"
+          ]
+        },
+        {
+          "start": 4159.9,
+          "end": 4160.679999999999,
+          "text": "好呢",
+          "reasons": [
+            "avg_logprob=-0.96"
+          ]
+        },
+        {
+          "start": 4160.679999999999,
+          "end": 4161.7,
+          "text": "看没了",
+          "reasons": [
+            "avg_logprob=-0.96"
+          ]
+        },
+        {
+          "start": 5195.3,
+          "end": 5196.58,
+          "text": "现在我们要不要估计",
+          "reasons": [
+            "avg_logprob=-0.93",
+            "compression=5.32"
+          ]
+        },
+        {
+          "start": 5196.84,
+          "end": 5198.12,
+          "text": "这个是什么的",
+          "reasons": [
+            "avg_logprob=-0.93",
+            "compression=5.32"
+          ]
+        },
+        {
+          "start": 5198.88,
+          "end": 5199.66,
+          "text": "但是我们现在要往的",
+          "reasons": [
+            "avg_logprob=-0.93",
+            "compression=5.32"
+          ]
+        },
+        {
+          "start": 5199.900000000001,
+          "end": 5200.16,
+          "text": "我们应该够",
+          "reasons": [
+            "avg_logprob=-0.93",
+            "compression=5.32"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 02:11:40"
+  },
+  {
+    "index": 4,
+    "name": "P178-第216-217天：应急响应篇&勒索病毒&系统样本家族&解密渠道&寄生入口&异常定性&处置封锁.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P178-第216-217天：应急响应篇&勒索病毒&系统样本家族&解密渠道&寄生入口&异常定性&处置封锁.mp4",
+    "output_dir": "transcripts\\04_P178-第216-217天：应急响应篇&勒索病毒&系统样本家族&解密渠道&寄生入口&异常定性&处置封锁",
+    "audio": ".asr_cache\\audio\\04_P178-第216-217天：应急响应篇&勒索病毒&系统样本家族&解密渠道&寄生入口&异常定性&处置封锁.wav",
+    "duration": 9401.1095,
+    "quality": {
+      "segment_count": 5089,
+      "suspicious_count": 177,
+      "suspicious": [
+        {
+          "start": 811.82,
+          "end": 812.1400000000001,
+          "text": "平时,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 812.1400000000001,
+          "end": 812.36,
+          "text": "尽管,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 812.36,
+          "end": 812.7600000000001,
+          "text": "所以,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 812.7600000000001,
+          "end": 813.2600000000001,
+          "text": "应该是,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 813.2600000000001,
+          "end": 817.5,
+          "text": "因为这些人的电脑和东西,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 817.5,
+          "end": 819.44,
+          "text": "比较核心,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 819.44,
+          "end": 822.0400000000001,
+          "text": "只要勒索了,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 822.0400000000001,
+          "end": 823.58,
+          "text": "八九不离十,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 823.58,
+          "end": 824.24,
+          "text": "对吧,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 824.24,
+          "end": 825.58,
+          "text": "可能就会支付赎金,",
+          "reasons": [
+            "avg_logprob=-1.29"
+          ]
+        },
+        {
+          "start": 1421.58,
+          "end": 1424.58,
+          "text": "好这个就是那手病毒的那个程序啊",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1424.58,
+          "end": 1425.9399999999998,
+          "text": "一旦用了",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1425.9399999999998,
+          "end": 1426.58,
+          "text": "一旦用了",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1426.58,
+          "end": 1427.58,
+          "text": "一个手机的就是这些人",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1427.58,
+          "end": 1428.58,
+          "text": "就这个是必须购物的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1428.58,
+          "end": 1429.58,
+          "text": "那些人能够克制的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1429.58,
+          "end": 1430.58,
+          "text": "用了这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1430.58,
+          "end": 1431.58,
+          "text": "那个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1431.58,
+          "end": 1432.58,
+          "text": "这些人会有的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1432.58,
+          "end": 1432.9399999999998,
+          "text": "但是这个有些什么",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1432.9399999999998,
+          "end": 1433.58,
+          "text": "用了这个软件的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1433.58,
+          "end": 1434.58,
+          "text": "这个是这个",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1434.58,
+          "end": 1435.58,
+          "text": "你这个用了这个",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1435.58,
+          "end": 1436.58,
+          "text": "这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1436.58,
+          "end": 1437.58,
+          "text": "这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1437.58,
+          "end": 1438.58,
+          "text": "这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1438.58,
+          "end": 1439.58,
+          "text": "这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1439.58,
+          "end": 1440.58,
+          "text": "这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1440.58,
+          "end": 1441.58,
+          "text": "这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        },
+        {
+          "start": 1441.58,
+          "end": 1442.58,
+          "text": "这个手机的",
+          "reasons": [
+            "avg_logprob=-1.16"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 02:21:34"
+  },
+  {
+    "index": 5,
+    "name": "P179-第218-219天：应急响应篇&内网攻防&爆破事件&代理隧道&流量提进程&系统日志&处置封锁.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P179-第218-219天：应急响应篇&内网攻防&爆破事件&代理隧道&流量提进程&系统日志&处置封锁.mp4",
+    "output_dir": "transcripts\\05_P179-第218-219天：应急响应篇&内网攻防&爆破事件&代理隧道&流量提进程&系统日志&处置封锁",
+    "audio": ".asr_cache\\audio\\05_P179-第218-219天：应急响应篇&内网攻防&爆破事件&代理隧道&流量提进程&系统日志&处置封锁.wav",
+    "duration": 11213.6126875,
+    "quality": {
+      "segment_count": 5835,
+      "suspicious_count": 67,
+      "suspicious": [
+        {
+          "start": 944.06,
+          "end": 944.9399999999999,
+          "text": "我删删了",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 945.5999999999999,
+          "end": 946.56,
+          "text": "我才知道",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 951.2199999999999,
+          "end": 951.76,
+          "text": "我拿到他的剪刀了",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 951.8399999999999,
+          "end": 953.04,
+          "text": "我看这个人生死了",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 954.3199999999999,
+          "end": 955.3199999999999,
+          "text": "我说我的天啊",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 956.0999999999999,
+          "end": 957.1999999999999,
+          "text": "我已经没人生死了",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 959.1199999999999,
+          "end": 959.9399999999999,
+          "text": "不是",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 959.9399999999999,
+          "end": 960.6199999999999,
+          "text": "我把这些人生死了",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 961.3399999999999,
+          "end": 962.7399999999999,
+          "text": "他在这个人生死了",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 963.0,
+          "end": 963.5999999999999,
+          "text": "我可以接受到",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 963.8599999999999,
+          "end": 964.52,
+          "text": "我得到",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 965.02,
+          "end": 965.68,
+          "text": "对",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 966.0799999999999,
+          "end": 966.76,
+          "text": "很久",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 966.9399999999999,
+          "end": 968.38,
+          "text": "我把这些人生死了",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 968.9399999999999,
+          "end": 970.66,
+          "text": "我可以接受到",
+          "reasons": [
+            "avg_logprob=-2.98"
+          ]
+        },
+        {
+          "start": 2814.66,
+          "end": 2817.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2817.66,
+          "end": 2818.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2818.66,
+          "end": 2819.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2819.66,
+          "end": 2820.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2820.66,
+          "end": 2821.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2821.66,
+          "end": 2822.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2822.66,
+          "end": 2823.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2823.66,
+          "end": 2824.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2824.66,
+          "end": 2825.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2825.66,
+          "end": 2826.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2826.66,
+          "end": 2827.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2827.66,
+          "end": 2828.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2828.66,
+          "end": 2829.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2829.66,
+          "end": 2830.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        },
+        {
+          "start": 2830.66,
+          "end": 2831.66,
+          "text": "失败",
+          "reasons": [
+            "compression=6.33"
+          ]
+        }
+      ],
+      "removed_hallucinations": [
+        {
+          "start": 1300.66,
+          "end": 1330.66,
+          "text": ""
+        },
+        {
+          "start": 6989.400000000001,
+          "end": 6990.18,
+          "text": "这个这个这个这个这个这个"
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 02:33:11"
+  },
+  {
+    "index": 6,
+    "name": "P180-第220-221天：应急响应篇&Web内存马查杀&JVM分析&Class提取&诊断反编译&日志定性.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P180-第220-221天：应急响应篇&Web内存马查杀&JVM分析&Class提取&诊断反编译&日志定性.mp4",
+    "output_dir": "transcripts\\06_P180-第220-221天：应急响应篇&Web内存马查杀&JVM分析&Class提取&诊断反编译&日志定性",
+    "audio": ".asr_cache\\audio\\06_P180-第220-221天：应急响应篇&Web内存马查杀&JVM分析&Class提取&诊断反编译&日志定性.wav",
+    "duration": 10062.1351875,
+    "quality": {
+      "segment_count": 5459,
+      "suspicious_count": 53,
+      "suspicious": [
+        {
+          "start": 1461.38,
+          "end": 1461.64,
+          "text": "bboa",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1464.7,
+          "end": 1465.74,
+          "text": "upload domo",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1467.0200000000002,
+          "end": 1467.22,
+          "text": "还有这个sif",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1467.2600000000002,
+          "end": 1467.66,
+          "text": "sif",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1467.66,
+          "end": 1467.98,
+          "text": "wb",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1468.0400000000002,
+          "end": 1469.3200000000002,
+          "text": "是吧",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1469.8200000000002,
+          "end": 1470.0800000000002,
+          "text": "manage",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1472.38,
+          "end": 1472.9,
+          "text": "暗号",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1473.16,
+          "end": 1473.92,
+          "text": "w",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1473.92,
+          "end": 1475.46,
+          "text": "jfins",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1477.0,
+          "end": 1477.5,
+          "text": "你是说",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1477.7600000000002,
+          "end": 1478.5400000000002,
+          "text": "还有个roote呢",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1479.0400000000002,
+          "end": 1479.8200000000002,
+          "text": "怎么没写上去啊",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1479.8200000000002,
+          "end": 1481.6000000000001,
+          "text": "root其实就是在跟着这个意思",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1483.14,
+          "end": 1483.4,
+          "text": "所以呢",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1483.66,
+          "end": 1484.16,
+          "text": "刚好对应上了",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1484.68,
+          "end": 1485.44,
+          "text": "没有其他的",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2846.18,
+          "end": 2847.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2847.18,
+          "end": 2848.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2848.18,
+          "end": 2849.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2849.18,
+          "end": 2850.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2850.18,
+          "end": 2851.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2851.18,
+          "end": 2852.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2852.18,
+          "end": 2853.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2853.18,
+          "end": 2854.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2854.18,
+          "end": 2855.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2855.18,
+          "end": 2856.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2856.18,
+          "end": 2857.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2857.18,
+          "end": 2858.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        },
+        {
+          "start": 2858.18,
+          "end": 2859.18,
+          "text": "港区",
+          "reasons": [
+            "compression=9.67"
+          ]
+        }
+      ],
+      "removed_hallucinations": [
+        {
+          "start": 4168.18,
+          "end": 4170.18,
+          "text": "这个这个这个这个这个这个"
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 02:44:32"
+  },
+  {
+    "index": 7,
+    "name": "P181-第222-223天：应急响应篇&Rookit后门&进程提取&网络发现&隐藏技术&Linux杀毒&OpenArk.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P181-第222-223天：应急响应篇&Rookit后门&进程提取&网络发现&隐藏技术&Linux杀毒&OpenArk.mp4",
+    "output_dir": "transcripts\\07_P181-第222-223天：应急响应篇&Rookit后门&进程提取&网络发现&隐藏技术&Linux杀毒&OpenArk",
+    "audio": ".asr_cache\\audio\\07_P181-第222-223天：应急响应篇&Rookit后门&进程提取&网络发现&隐藏技术&Linux杀毒&OpenArk.wav",
+    "duration": 10875.06575,
+    "quality": {
+      "segment_count": 5681,
+      "suspicious_count": 180,
+      "suspicious": [
+        {
+          "start": 263.98,
+          "end": 265.98,
+          "text": "来说了。我们是什么呢?",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 265.98,
+          "end": 267.98,
+          "text": "183天。",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 267.98,
+          "end": 281.98,
+          "text": "193天。Windows的。这个项目。",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 281.98,
+          "end": 283.98,
+          "text": "195天。Linux的。这个项目。",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 1932.28,
+          "end": 1933.3,
+          "text": "对吧",
+          "reasons": [
+            "avg_logprob=-2.31"
+          ]
+        },
+        {
+          "start": 2107.92,
+          "end": 2108.82,
+          "text": "看起来",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2108.82,
+          "end": 2109.04,
+          "text": "我怎么说",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2109.12,
+          "end": 2109.9,
+          "text": "我来说",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2113.8,
+          "end": 2114.2400000000002,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2114.32,
+          "end": 2115.02,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2115.08,
+          "end": 2115.56,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2115.56,
+          "end": 2115.86,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2116.12,
+          "end": 2116.76,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2117.14,
+          "end": 2117.44,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2117.9,
+          "end": 2118.42,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2118.6800000000003,
+          "end": 2119.2200000000003,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2119.44,
+          "end": 2121.08,
+          "text": "我去",
+          "reasons": [
+            "avg_logprob=-2.17"
+          ]
+        },
+        {
+          "start": 2177.4,
+          "end": 2180.2200000000003,
+          "text": "回答",
+          "reasons": [
+            "compression=7.11"
+          ]
+        },
+        {
+          "start": 2180.2200000000003,
+          "end": 2180.7200000000003,
+          "text": "回答呀",
+          "reasons": [
+            "compression=7.11"
+          ]
+        },
+        {
+          "start": 2180.7200000000003,
+          "end": 2182.62,
+          "text": "封厨",
+          "reasons": [
+            "compression=7.11"
+          ]
+        },
+        {
+          "start": 2182.62,
+          "end": 2183.1,
+          "text": "封厨",
+          "reasons": [
+            "compression=7.11"
+          ]
+        },
+        {
+          "start": 2183.1,
+          "end": 2184.0,
+          "text": "都是封厨啊",
+          "reasons": [
+            "compression=7.11"
+          ]
+        },
+        {
+          "start": 2184.0,
+          "end": 2185.8,
+          "text": "你们说封炉呢",
+          "reasons": [
+            "compression=7.11"
+          ]
+        },
+        {
+          "start": 2185.8,
+          "end": 2188.6600000000003,
+          "text": "都一说熟都跟他说熟",
+          "reasons": [
+            "compression=7.11"
+          ]
+        },
+        {
+          "start": 2547.02,
+          "end": 2550.38,
+          "text": "同樣式的BottingPayload指向這個IP地址四個一端口",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 2550.38,
+          "end": 2552.62,
+          "text": "生成為1.ef文件",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 2559.12,
+          "end": 2560.12,
+          "text": "注意",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 2565.82,
+          "end": 2569.12,
+          "text": "生存出來之後呢 將這個文件給它撈出來",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 3224.32,
+          "end": 3227.32,
+          "text": "還有一張圖",
+          "reasons": [
+            "avg_logprob=-1.39"
+          ]
+        },
+        {
+          "start": 3227.32,
+          "end": 3229.32,
+          "text": "這個",
+          "reasons": [
+            "avg_logprob=-1.39"
+          ]
+        }
+      ],
+      "existing_subtitle": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P181-第222-223天：应急响应篇&Rookit后门&进程提取&网络发现&隐藏技术&Linux杀毒&OpenArk.字幕.ai-zh.ass",
+      "ass_similarity": 0.6997
+    },
+    "completed_at": "2026-05-17 02:58:12"
+  },
+  {
+    "index": 8,
+    "name": "P182-第224-225天：ELK系统&日志采集分析&Yara规则&样本识别&特征提取&规则编写.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P182-第224-225天：ELK系统&日志采集分析&Yara规则&样本识别&特征提取&规则编写.mp4",
+    "output_dir": "transcripts\\08_P182-第224-225天：ELK系统&日志采集分析&Yara规则&样本识别&特征提取&规则编写",
+    "audio": ".asr_cache\\audio\\08_P182-第224-225天：ELK系统&日志采集分析&Yara规则&样本识别&特征提取&规则编写.wav",
+    "duration": 11519.8606875,
+    "quality": {
+      "segment_count": 6675,
+      "suspicious_count": 91,
+      "suspicious": [
+        {
+          "start": 3817.04,
+          "end": 3818.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3818.04,
+          "end": 3821.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3821.04,
+          "end": 3823.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3823.04,
+          "end": 3824.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3824.04,
+          "end": 3825.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3825.04,
+          "end": 3826.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3826.04,
+          "end": 3827.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3827.04,
+          "end": 3829.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 3829.04,
+          "end": 3830.04,
+          "text": "10d5A90",
+          "reasons": [
+            "compression=3.50"
+          ]
+        },
+        {
+          "start": 4656.44,
+          "end": 4657.2,
+          "text": "是这个里面吗",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4657.719999999999,
+          "end": 4658.48,
+          "text": "不是不是",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4658.74,
+          "end": 4659.759999999999,
+          "text": "这里",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4660.0199999999995,
+          "end": 4661.82,
+          "text": "应该是这个",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4662.08,
+          "end": 4662.58,
+          "text": "startup",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4662.839999999999,
+          "end": 4663.599999999999,
+          "text": "应该是这里面",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4663.86,
+          "end": 4664.639999999999,
+          "text": "好像是在这里配置的啊",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4664.879999999999,
+          "end": 4665.66,
+          "text": "看一下",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 4670.280000000001,
+          "end": 4696.38,
+          "text": "它配置这个加瓦的",
+          "reasons": [
+            "avg_logprob=-0.99"
+          ]
+        },
+        {
+          "start": 6364.98,
+          "end": 6365.5,
+          "text": "我创建的",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 6366.259999999999,
+          "end": 6367.0199999999995,
+          "text": "然后呢",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 6367.0199999999995,
+          "end": 6367.799999999999,
+          "text": "创建的目录",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 6368.0599999999995,
+          "end": 6368.82,
+          "text": "然后呢在这里编辑一下",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 6369.08,
+          "end": 6370.62,
+          "text": "把刚才的规则",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 6371.12,
+          "end": 6371.379999999999,
+          "text": "写进去",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 6371.639999999999,
+          "end": 6372.139999999999,
+          "text": "好我们保存一下",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 6372.4,
+          "end": 6373.179999999999,
+          "text": "那么这里是",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 7354.66,
+          "end": 7355.36,
+          "text": "这个UR2-3",
+          "reasons": [
+            "compression=3.19"
+          ]
+        },
+        {
+          "start": 7355.36,
+          "end": 7356.2,
+          "text": "这个UR1-1",
+          "reasons": [
+            "compression=3.19"
+          ]
+        },
+        {
+          "start": 7356.2,
+          "end": 7356.46,
+          "text": "这个UR2-1",
+          "reasons": [
+            "compression=3.19"
+          ]
+        },
+        {
+          "start": 7356.46,
+          "end": 7357.48,
+          "text": "这个UR2-2",
+          "reasons": [
+            "compression=3.19"
+          ]
+        }
+      ],
+      "removed_hallucinations": [
+        {
+          "start": 261.7,
+          "end": 280.7,
+          "text": "。"
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 03:12:45"
+  },
+  {
+    "index": 9,
+    "name": "P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查.mp4",
+    "output_dir": "transcripts\\09_P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查",
+    "audio": ".asr_cache\\audio\\09_P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查.wav",
+    "duration": 9867.48225,
+    "quality": {
+      "segment_count": 4943,
+      "suspicious_count": 255,
+      "suspicious": [
+        {
+          "start": 510.2,
+          "end": 513.2,
+          "text": "我看你们的这个打减了。",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 513.2,
+          "end": 514.2,
+          "text": "哎。",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 514.2,
+          "end": 518.2,
+          "text": "你这里面这是搞什么飞架子。",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 518.2,
+          "end": 519.2,
+          "text": "哈哈。",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 519.2,
+          "end": 521.2,
+          "text": "搞我是吧。",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 521.2,
+          "end": 523.2,
+          "text": "哎。",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 523.2,
+          "end": 524.2,
+          "text": "等一下啊。",
+          "reasons": [
+            "avg_logprob=-0.92"
+          ]
+        },
+        {
+          "start": 960.2,
+          "end": 962.2,
+          "text": "这是我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 962.2,
+          "end": 963.2,
+          "text": "在这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 963.2,
+          "end": 964.2,
+          "text": "我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 964.2,
+          "end": 965.2,
+          "text": "我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 965.2,
+          "end": 966.2,
+          "text": "更多的。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 966.2,
+          "end": 967.2,
+          "text": "他在这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 967.2,
+          "end": 968.2,
+          "text": "在这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 968.2,
+          "end": 969.2,
+          "text": "是我们的那种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 969.2,
+          "end": 970.2,
+          "text": "我们的这些方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 970.2,
+          "end": 971.2,
+          "text": "看这个方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 971.2,
+          "end": 972.2,
+          "text": "好了。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 972.2,
+          "end": 973.2,
+          "text": "好。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 973.2,
+          "end": 974.2,
+          "text": "是我们的当时。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 974.2,
+          "end": 975.2,
+          "text": "我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 975.2,
+          "end": 976.2,
+          "text": "所以。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 976.2,
+          "end": 977.2,
+          "text": "我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 977.2,
+          "end": 978.2,
+          "text": "我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 978.2,
+          "end": 979.2,
+          "text": "我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 979.2,
+          "end": 981.2,
+          "text": "我们的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 981.2,
+          "end": 982.2,
+          "text": "的这种方法要去看。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 982.2,
+          "end": 983.2,
+          "text": "实际。",
+          "reasons": [
+            "avg_logprob=-0.98",
+            "compression=3.91"
+          ]
+        },
+        {
+          "start": 1490.32,
+          "end": 1492.32,
+          "text": "这",
+          "reasons": [
+            "compression=3.07"
+          ]
+        },
+        {
+          "start": 1492.32,
+          "end": 1493.32,
+          "text": "那",
+          "reasons": [
+            "compression=3.07"
+          ]
+        }
+      ],
+      "existing_subtitle": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查.字幕.ai-zh.ass",
+      "ass_similarity": 0.74425
+    },
+    "completed_at": "2026-05-17 03:24:34"
+  },
+  {
+    "index": 10,
+    "name": "P184-第228-229天：流量分析篇&WebShell工具类&数据解密&特征研判&哥斯拉&天蝎&冰蝎&蚁剑.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P184-第228-229天：流量分析篇&WebShell工具类&数据解密&特征研判&哥斯拉&天蝎&冰蝎&蚁剑.mp4",
+    "output_dir": "transcripts\\10_P184-第228-229天：流量分析篇&WebShell工具类&数据解密&特征研判&哥斯拉&天蝎&冰蝎&蚁剑",
+    "audio": ".asr_cache\\audio\\10_P184-第228-229天：流量分析篇&WebShell工具类&数据解密&特征研判&哥斯拉&天蝎&冰蝎&蚁剑.wav",
+    "duration": 11920.3816875,
+    "quality": {
+      "segment_count": 6603,
+      "suspicious_count": 143,
+      "suspicious": [
+        {
+          "start": 179.0,
+          "end": 181.0,
+          "text": "哪个呢是?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 181.0,
+          "end": 182.0,
+          "text": "这个是哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 182.0,
+          "end": 184.0,
+          "text": "这个是哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 184.0,
+          "end": 185.0,
+          "text": "哪个是哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 185.0,
+          "end": 186.0,
+          "text": "哪个是哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 186.0,
+          "end": 187.0,
+          "text": "哪个是哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 187.0,
+          "end": 188.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 188.0,
+          "end": 189.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 189.0,
+          "end": 190.0,
+          "text": "哪个是哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 190.0,
+          "end": 191.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 191.0,
+          "end": 192.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 192.0,
+          "end": 193.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 193.0,
+          "end": 194.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 194.0,
+          "end": 195.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 195.0,
+          "end": 196.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 196.0,
+          "end": 198.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 198.0,
+          "end": 199.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 199.0,
+          "end": 200.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 200.0,
+          "end": 201.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 201.0,
+          "end": 202.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 202.0,
+          "end": 203.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 203.0,
+          "end": 204.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 204.0,
+          "end": 205.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 205.0,
+          "end": 206.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 206.0,
+          "end": 207.0,
+          "text": "哪个呢?",
+          "reasons": [
+            "compression=6.82"
+          ]
+        },
+        {
+          "start": 4558.0,
+          "end": 4560.0,
+          "text": "好拖过来",
+          "reasons": [
+            "compression=10.50"
+          ]
+        },
+        {
+          "start": 4560.0,
+          "end": 4561.0,
+          "text": "好拖过来",
+          "reasons": [
+            "compression=10.50"
+          ]
+        },
+        {
+          "start": 4561.0,
+          "end": 4562.0,
+          "text": "好拖过来",
+          "reasons": [
+            "compression=10.50"
+          ]
+        },
+        {
+          "start": 4562.0,
+          "end": 4563.0,
+          "text": "好拖过来",
+          "reasons": [
+            "compression=10.50"
+          ]
+        },
+        {
+          "start": 4563.0,
+          "end": 4564.0,
+          "text": "好拖过来",
+          "reasons": [
+            "compression=10.50"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 03:40:40"
+  },
+  {
+    "index": 11,
+    "name": "P185-第230天：流量分析篇&内网隧道工具类&版本标记&字符特征&FRP&NPS&reGeorg&Venom.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P185-第230天：流量分析篇&内网隧道工具类&版本标记&字符特征&FRP&NPS&reGeorg&Venom.mp4",
+    "output_dir": "transcripts\\11_P185-第230天：流量分析篇&内网隧道工具类&版本标记&字符特征&FRP&NPS&reGeorg&Venom",
+    "audio": ".asr_cache\\audio\\11_P185-第230天：流量分析篇&内网隧道工具类&版本标记&字符特征&FRP&NPS&reGeorg&Venom.wav",
+    "duration": 5323.7086875,
+    "quality": {
+      "segment_count": 2679,
+      "suspicious_count": 77,
+      "suspicious": [
+        {
+          "start": 2830.22,
+          "end": 2834.1,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-1.31"
+          ]
+        },
+        {
+          "start": 3010.1,
+          "end": 3012.1,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-1.98"
+          ]
+        },
+        {
+          "start": 3025.44,
+          "end": 3027.44,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-1.98"
+          ]
+        },
+        {
+          "start": 3027.44,
+          "end": 3029.56,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-1.98"
+          ]
+        },
+        {
+          "start": 3097.74,
+          "end": 3100.62,
+          "text": "只要把这边放在水壁里面",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3100.62,
+          "end": 3102.2999999999997,
+          "text": "再放下",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3102.4199999999996,
+          "end": 3103.7799999999997,
+          "text": "这边就说",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3103.7799999999997,
+          "end": 3105.2999999999997,
+          "text": "这个我怕别放了",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3105.2999999999997,
+          "end": 3106.4399999999996,
+          "text": "但是我怕我怕你会放在那里",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3106.4399999999996,
+          "end": 3107.3799999999997,
+          "text": "这边就会放在那里",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3107.3799999999997,
+          "end": 3108.12,
+          "text": "我怕我怕你会放上我",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3108.12,
+          "end": 3109.2999999999997,
+          "text": "它是因为我怕你一样",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3109.2999999999997,
+          "end": 3110.62,
+          "text": "这边就会放在那里",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3110.62,
+          "end": 3112.9799999999996,
+          "text": "就会放在那里",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3112.9799999999996,
+          "end": 3113.3599999999997,
+          "text": "但我怕你会放在那里",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3113.3599999999997,
+          "end": 3114.2999999999997,
+          "text": "这边不停",
+          "reasons": [
+            "avg_logprob=-2.35"
+          ]
+        },
+        {
+          "start": 3114.3,
+          "end": 3116.3,
+          "text": "按摩",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 3137.3,
+          "end": 3139.3,
+          "text": "安全支柱開了呀",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 3139.3,
+          "end": 3142.3,
+          "text": "狗機把外星人打不開了呀",
+          "reasons": [
+            "avg_logprob=-0.87"
+          ]
+        },
+        {
+          "start": 3354.3,
+          "end": 3356.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3356.3,
+          "end": 3360.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3360.3,
+          "end": 3362.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3362.3,
+          "end": 3364.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3364.3,
+          "end": 3366.3,
+          "text": "我應該按摩",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3366.3,
+          "end": 3367.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3367.3,
+          "end": 3368.3,
+          "text": "大部分",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3368.3,
+          "end": 3369.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3369.3,
+          "end": 3370.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3370.3,
+          "end": 3371.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        },
+        {
+          "start": 3372.3,
+          "end": 3373.3,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.43"
+          ]
+        }
+      ],
+      "removed_hallucinations": [
+        {
+          "start": 2945.1,
+          "end": 2946.1,
+          "text": "改改改改改改"
+        }
+      ],
+      "existing_subtitle": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P185-第230天：流量分析篇&内网隧道工具类&版本标记&字符特征&FRP&NPS&reGeorg&Venom.字幕.ai-zh.ass",
+      "ass_similarity": 0.7853217699299424
+    },
+    "completed_at": "2026-05-17 03:46:46"
+  },
+  {
+    "index": 12,
+    "name": "P3-第3天：Web架构&OSS存储&负载均衡&CDN加速&反向代理&WAF防护.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P3-第3天：Web架构&OSS存储&负载均衡&CDN加速&反向代理&WAF防护.mp4",
+    "output_dir": "transcripts\\12_P3-第3天：Web架构&OSS存储&负载均衡&CDN加速&反向代理&WAF防护",
+    "audio": ".asr_cache\\audio\\12_P3-第3天：Web架构&OSS存储&负载均衡&CDN加速&反向代理&WAF防护.wav",
+    "duration": 5290.5813125,
+    "quality": {
+      "segment_count": 2551,
+      "suspicious_count": 28,
+      "suspicious": [
+        {
+          "start": 2091.5,
+          "end": 2093.1,
+          "text": "哦",
+          "reasons": [
+            "avg_logprob=-2.32"
+          ]
+        },
+        {
+          "start": 2093.1,
+          "end": 2108.6,
+          "text": "是",
+          "reasons": [
+            "avg_logprob=-2.32"
+          ]
+        },
+        {
+          "start": 3615.68,
+          "end": 3617.68,
+          "text": "我就随便找个网站后台了",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3617.68,
+          "end": 3618.68,
+          "text": "那这是个学校的网站后台",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3618.68,
+          "end": 3619.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3619.68,
+          "end": 3620.68,
+          "text": "这是个学校的网站后台",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3620.68,
+          "end": 3621.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3621.68,
+          "end": 3624.68,
+          "text": "这是个学校的网站后台啊",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3624.68,
+          "end": 3626.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3626.68,
+          "end": 3628.68,
+          "text": "这是个学校的网站后台啊",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3628.68,
+          "end": 3629.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3629.68,
+          "end": 3630.68,
+          "text": "这是个学校的网站后台啊",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3630.68,
+          "end": 3631.68,
+          "text": "就是说",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3631.68,
+          "end": 3632.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3632.68,
+          "end": 3633.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3633.68,
+          "end": 3634.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3634.68,
+          "end": 3635.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3635.68,
+          "end": 3636.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3636.68,
+          "end": 3637.18,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3637.68,
+          "end": 3638.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3638.68,
+          "end": 3639.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3639.68,
+          "end": 3640.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3640.68,
+          "end": 3641.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3641.68,
+          "end": 3642.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3642.68,
+          "end": 3643.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3643.68,
+          "end": 3644.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 3644.68,
+          "end": 3645.68,
+          "text": "对不对",
+          "reasons": [
+            "compression=3.85"
+          ]
+        },
+        {
+          "start": 4976.94,
+          "end": 5006.919999999999,
+          "text": "打贝",
+          "reasons": [
+            "avg_logprob=-2.38"
+          ]
+        }
+      ],
+      "removed_hallucinations": [
+        {
+          "start": 4946.94,
+          "end": 4976.94,
+          "text": ""
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 03:53:00"
+  },
+  {
+    "index": 13,
+    "name": "P4-第4天：APP架构&小程序&H5+Vue语言&Web封装&原生开发&Flutter.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P4-第4天：APP架构&小程序&H5+Vue语言&Web封装&原生开发&Flutter.mp4",
+    "output_dir": "transcripts\\13_P4-第4天：APP架构&小程序&H5+Vue语言&Web封装&原生开发&Flutter",
+    "audio": ".asr_cache\\audio\\13_P4-第4天：APP架构&小程序&H5+Vue语言&Web封装&原生开发&Flutter.wav",
+    "duration": 4544.0,
+    "quality": {
+      "segment_count": 1971,
+      "suspicious_count": 53,
+      "suspicious": [
+        {
+          "start": 537.1,
+          "end": 538.1,
+          "text": "刚才有人问什么东西啊。",
+          "reasons": [
+            "compression=2.97"
+          ]
+        },
+        {
+          "start": 538.1,
+          "end": 540.1,
+          "text": "这一天讲,谁的人绕过,能不能试试找这个盒子。",
+          "reasons": [
+            "compression=2.97"
+          ]
+        },
+        {
+          "start": 540.1,
+          "end": 543.1,
+          "text": "这一天讲,谁的人绕过,能不能试试找这个盒子。",
+          "reasons": [
+            "compression=2.97"
+          ]
+        },
+        {
+          "start": 543.1,
+          "end": 545.1,
+          "text": "这一天讲,谁的人绕过能不能试试找这个盒子。",
+          "reasons": [
+            "compression=2.97"
+          ]
+        },
+        {
+          "start": 545.1,
+          "end": 547.1,
+          "text": "这一天讲,谁人绕过呢,能不能试试找这个盒子。",
+          "reasons": [
+            "compression=2.97"
+          ]
+        },
+        {
+          "start": 547.1,
+          "end": 561.1,
+          "text": "这一天讲,谁的人绕过呢,能不能试试找这个盒子。",
+          "reasons": [
+            "compression=2.97"
+          ]
+        },
+        {
+          "start": 864.78,
+          "end": 894.78,
+          "text": "这个是赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢�",
+          "reasons": [
+            "compression=12.11",
+            "possible repetition"
+          ]
+        },
+        {
+          "start": 2859.16,
+          "end": 2859.68,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2859.68,
+          "end": 2860.3399999999997,
+          "text": "对",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2860.66,
+          "end": 2860.96,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2861.3399999999997,
+          "end": 2862.08,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2862.24,
+          "end": 2862.8799999999997,
+          "text": "对",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2863.68,
+          "end": 2864.02,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2864.02,
+          "end": 2864.62,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2865.2799999999997,
+          "end": 2866.12,
+          "text": "什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2866.44,
+          "end": 2867.52,
+          "text": "你怎么还能够",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2867.52,
+          "end": 2868.08,
+          "text": "给你",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2868.7,
+          "end": 2868.8799999999997,
+          "text": "你怎么还能够",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2868.8799999999997,
+          "end": 2869.7,
+          "text": "你怎么还在来",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2869.92,
+          "end": 2870.54,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2870.68,
+          "end": 2871.52,
+          "text": "我找到",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2871.7599999999998,
+          "end": 2872.16,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2872.56,
+          "end": 2873.06,
+          "text": "什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2873.44,
+          "end": 2873.56,
+          "text": "是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2873.7799999999997,
+          "end": 2874.52,
+          "text": "我想",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2874.52,
+          "end": 2874.66,
+          "text": "这才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2875.04,
+          "end": 2875.08,
+          "text": "说",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2875.3199999999997,
+          "end": 2875.74,
+          "text": "你怎么还在",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2875.8599999999997,
+          "end": 2876.3799999999997,
+          "text": "那才是什么呢",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        },
+        {
+          "start": 2876.56,
+          "end": 2877.8199999999997,
+          "text": "我还在上",
+          "reasons": [
+            "avg_logprob=-2.28",
+            "compression=3.23"
+          ]
+        }
+      ],
+      "removed_hallucinations": [
+        {
+          "start": 502.1,
+          "end": 507.1,
+          "text": "。"
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 03:58:02"
+  },
+  {
+    "index": 14,
+    "name": "P5-第5天：反弹SHELL&不回显带外&正反向连接&防火墙出入站&文件下载.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P5-第5天：反弹SHELL&不回显带外&正反向连接&防火墙出入站&文件下载.mp4",
+    "output_dir": "transcripts\\14_P5-第5天：反弹SHELL&不回显带外&正反向连接&防火墙出入站&文件下载",
+    "audio": ".asr_cache\\audio\\14_P5-第5天：反弹SHELL&不回显带外&正反向连接&防火墙出入站&文件下载.wav",
+    "duration": 6125.952,
+    "quality": {
+      "segment_count": 3413,
+      "suspicious_count": 61,
+      "suspicious": [
+        {
+          "start": 771.4,
+          "end": 801.4,
+          "text": "NCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCnCn",
+          "reasons": [
+            "compression=17.00",
+            "possible repetition"
+          ]
+        },
+        {
+          "start": 2694.6,
+          "end": 2695.94,
+          "text": "权限",
+          "reasons": [
+            "avg_logprob=-1.27"
+          ]
+        },
+        {
+          "start": 2695.94,
+          "end": 2697.14,
+          "text": "那",
+          "reasons": [
+            "avg_logprob=-1.27"
+          ]
+        },
+        {
+          "start": 2697.14,
+          "end": 2697.94,
+          "text": "权限",
+          "reasons": [
+            "avg_logprob=-1.27"
+          ]
+        },
+        {
+          "start": 2697.94,
+          "end": 2698.94,
+          "text": "权限",
+          "reasons": [
+            "avg_logprob=-1.27"
+          ]
+        },
+        {
+          "start": 2698.94,
+          "end": 2699.46,
+          "text": "权限",
+          "reasons": [
+            "avg_logprob=-1.27"
+          ]
+        },
+        {
+          "start": 2699.46,
+          "end": 2700.16,
+          "text": "权限",
+          "reasons": [
+            "avg_logprob=-1.27"
+          ]
+        },
+        {
+          "start": 3485.46,
+          "end": 3486.46,
+          "text": "这里它五66没开",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3486.46,
+          "end": 3487.46,
+          "text": "说明没有资金成功啊",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3487.46,
+          "end": 3488.46,
+          "text": "刚才是什么情况",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3488.46,
+          "end": 3489.46,
+          "text": "先把这个关掉",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3489.46,
+          "end": 3490.46,
+          "text": "老师年年年年年年",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3490.46,
+          "end": 3491.46,
+          "text": "没有个鬼啊呢",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3510.46,
+          "end": 3511.46,
+          "text": "哎有个包车啊",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3511.46,
+          "end": 3512.46,
+          "text": "在这里包了个车啊",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3512.46,
+          "end": 3513.46,
+          "text": "这个车啊",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3513.46,
+          "end": 3514.46,
+          "text": "的车能有什么车能有什么车",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 5309.46,
+          "end": 5311.46,
+          "text": "咱们摆得没有",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5311.46,
+          "end": 5312.46,
+          "text": "在擠上",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5312.46,
+          "end": 5313.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5313.46,
+          "end": 5314.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5314.46,
+          "end": 5315.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5315.46,
+          "end": 5316.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5316.46,
+          "end": 5317.46,
+          "text": "这回事",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5317.46,
+          "end": 5318.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5318.46,
+          "end": 5319.46,
+          "text": "这回事",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5319.46,
+          "end": 5320.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5320.46,
+          "end": 5321.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5321.46,
+          "end": 5322.46,
+          "text": "这个",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        },
+        {
+          "start": 5322.46,
+          "end": 5323.46,
+          "text": "看着",
+          "reasons": [
+            "avg_logprob=-1.30"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 04:05:34"
+  },
+  {
+    "index": 15,
+    "name": "P6-第6天：抓包技术&HTTPS协议&APP&小程序&PC应用&WEB&转发联动.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P6-第6天：抓包技术&HTTPS协议&APP&小程序&PC应用&WEB&转发联动.mp4",
+    "output_dir": "transcripts\\15_P6-第6天：抓包技术&HTTPS协议&APP&小程序&PC应用&WEB&转发联动",
+    "audio": ".asr_cache\\audio\\15_P6-第6天：抓包技术&HTTPS协议&APP&小程序&PC应用&WEB&转发联动.wav",
+    "duration": 6382.848,
+    "quality": {
+      "segment_count": 3597,
+      "suspicious_count": 45,
+      "suspicious": [
+        {
+          "start": 3346.16,
+          "end": 3351.56,
+          "text": "这",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3351.56,
+          "end": 3353.56,
+          "text": "这个代理我开了吗",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3353.56,
+          "end": 3355.06,
+          "text": "关一下",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3362.56,
+          "end": 3363.2599999999998,
+          "text": "我先打开一下",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 3364.66,
+          "end": 3365.2599999999998,
+          "text": "我先打开一下",
+          "reasons": [
+            "avg_logprob=-0.89"
+          ]
+        },
+        {
+          "start": 4159.679999999999,
+          "end": 4169.38,
+          "text": "好这个是我们的这个这个这个这个这个这个这个这个这个这个这个这个",
+          "reasons": [
+            "possible repetition"
+          ]
+        },
+        {
+          "start": 4354.72,
+          "end": 4355.72,
+          "text": "登录",
+          "reasons": [
+            "avg_logprob=-0.91"
+          ]
+        },
+        {
+          "start": 4355.72,
+          "end": 4356.72,
+          "text": "那",
+          "reasons": [
+            "avg_logprob=-0.91"
+          ]
+        },
+        {
+          "start": 4356.72,
+          "end": 4357.72,
+          "text": "诺",
+          "reasons": [
+            "avg_logprob=-0.91"
+          ]
+        },
+        {
+          "start": 5937.72,
+          "end": 5938.72,
+          "text": "写个文件",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5938.72,
+          "end": 5939.72,
+          "text": "写个文件",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5939.72,
+          "end": 5940.72,
+          "text": "写get.date.pp",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5940.72,
+          "end": 5941.72,
+          "text": "啊",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5941.72,
+          "end": 5942.72,
+          "text": "结收",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5942.72,
+          "end": 5943.72,
+          "text": "data后面的什么",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5943.72,
+          "end": 5944.72,
+          "text": "然后这个的数据",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5944.72,
+          "end": 5945.72,
+          "text": "又从哪里呢",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5945.72,
+          "end": 5946.72,
+          "text": "哪里呢",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5946.72,
+          "end": 5947.72,
+          "text": "这边呢",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5947.72,
+          "end": 5947.92,
+          "text": "就是说",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5947.92,
+          "end": 5948.72,
+          "text": "就是说",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5948.72,
+          "end": 5949.72,
+          "text": "这边呢",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5949.72,
+          "end": 5950.72,
+          "text": "这个是这个",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5950.72,
+          "end": 5951.72,
+          "text": "那种的",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5951.72,
+          "end": 5952.72,
+          "text": "一个",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5952.72,
+          "end": 5953.72,
+          "text": "就是说",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5953.72,
+          "end": 5954.22,
+          "text": "这个",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5954.22,
+          "end": 5955.58,
+          "text": "这个",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5955.58,
+          "end": 5955.72,
+          "text": "这个",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        },
+        {
+          "start": 5955.72,
+          "end": 5956.72,
+          "text": "就是这个",
+          "reasons": [
+            "avg_logprob=-0.95"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 04:12:08"
+  },
+  {
+    "index": 16,
+    "name": "P7-第7天：基础入门-抓包技术&全局协议&封包监听&网卡模式&APP&小程序&PC应用.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P7-第7天：基础入门-抓包技术&全局协议&封包监听&网卡模式&APP&小程序&PC应用.mp4",
+    "output_dir": "transcripts\\16_P7-第7天：基础入门-抓包技术&全局协议&封包监听&网卡模式&APP&小程序&PC应用",
+    "audio": ".asr_cache\\audio\\16_P7-第7天：基础入门-抓包技术&全局协议&封包监听&网卡模式&APP&小程序&PC应用.wav",
+    "duration": 4595.46125,
+    "quality": {
+      "segment_count": 2182,
+      "suspicious_count": 19,
+      "suspicious": [
+        {
+          "start": 147.78,
+          "end": 152.38,
+          "text": "把这个APP的窗口给他搞小一点吧",
+          "reasons": [
+            "avg_logprob=-1.08"
+          ]
+        },
+        {
+          "start": 152.9,
+          "end": 154.18,
+          "text": "手机模式",
+          "reasons": [
+            "avg_logprob=-1.08"
+          ]
+        },
+        {
+          "start": 1596.92,
+          "end": 1597.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1601.92,
+          "end": 1602.42,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1602.92,
+          "end": 1603.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1610.92,
+          "end": 1611.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1612.92,
+          "end": 1613.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1614.92,
+          "end": 1615.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1616.92,
+          "end": 1617.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1618.92,
+          "end": 1619.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1620.92,
+          "end": 1621.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 1622.92,
+          "end": 1623.92,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-0.98"
+          ]
+        },
+        {
+          "start": 4511.34,
+          "end": 4521.64,
+          "text": "轻人和外信和他们们互相抓",
+          "reasons": [
+            "avg_logprob=-1.57"
+          ]
+        },
+        {
+          "start": 4521.64,
+          "end": 4522.14,
+          "text": "啥意思啊",
+          "reasons": [
+            "avg_logprob=-1.57"
+          ]
+        },
+        {
+          "start": 4593.54,
+          "end": 4595.54,
+          "text": "我就说这一期看",
+          "reasons": [
+            "avg_logprob=-1.12"
+          ]
+        },
+        {
+          "start": 4595.54,
+          "end": 4596.54,
+          "text": "裤子",
+          "reasons": [
+            "avg_logprob=-1.12"
+          ]
+        },
+        {
+          "start": 4596.54,
+          "end": 4600.54,
+          "text": "这一期看",
+          "reasons": [
+            "avg_logprob=-1.12"
+          ]
+        },
+        {
+          "start": 4600.54,
+          "end": 4602.54,
+          "text": "这期看",
+          "reasons": [
+            "avg_logprob=-1.12"
+          ]
+        },
+        {
+          "start": 4602.54,
+          "end": 4608.54,
+          "text": "这期看",
+          "reasons": [
+            "avg_logprob=-1.12"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 04:16:08"
+  },
+  {
+    "index": 17,
+    "name": "P8-第8天：算法分析&传输加密&数据格式&密文存储&代码混淆&逆向保护护.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P8-第8天：算法分析&传输加密&数据格式&密文存储&代码混淆&逆向保护护.mp4",
+    "output_dir": "transcripts\\17_P8-第8天：算法分析&传输加密&数据格式&密文存储&代码混淆&逆向保护护",
+    "audio": ".asr_cache\\audio\\17_P8-第8天：算法分析&传输加密&数据格式&密文存储&代码混淆&逆向保护护.wav",
+    "duration": 5728.0841875,
+    "quality": {
+      "segment_count": 3137,
+      "suspicious_count": 49,
+      "suspicious": [
+        {
+          "start": 2082.3,
+          "end": 2083.3,
+          "text": "密码呢就写12356",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2083.3,
+          "end": 2084.3,
+          "text": "好吧",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2084.3,
+          "end": 2085.3,
+          "text": "就写12356",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2085.3,
+          "end": 2086.3,
+          "text": "好吧",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2086.3,
+          "end": 2089.3,
+          "text": "就是后台的管理的账密码",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2089.3,
+          "end": 2090.3,
+          "text": "好点击把它安装一下",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2090.3,
+          "end": 2091.3,
+          "text": "好这里呢",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2091.3,
+          "end": 2092.3,
+          "text": "已经这个安装成功",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2092.3,
+          "end": 2093.3,
+          "text": "好可以看一下啊",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2093.3,
+          "end": 2094.3,
+          "text": "这是网站的一个首页",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2094.3,
+          "end": 2095.3,
+          "text": "这个首页",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2095.3,
+          "end": 2096.2400000000002,
+          "text": "就是网站的一个",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2096.2400000000002,
+          "end": 2097.3,
+          "text": "一只只中间",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2097.3,
+          "end": 2098.3,
+          "text": "一只中间的小页",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2098.3,
+          "end": 2099.3,
+          "text": "然后我现在来放入",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2099.3,
+          "end": 2100.3,
+          "text": "这个中间的一个",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2100.3,
+          "end": 2101.3,
+          "text": "就是这个新的小页",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2101.3,
+          "end": 2102.3,
+          "text": "小页",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2102.3,
+          "end": 2104.3,
+          "text": "你还要在公司中间的一只小页",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2104.3,
+          "end": 2105.3,
+          "text": "这个招物",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2105.3,
+          "end": 2106.3,
+          "text": "这个增加的一个",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2106.3,
+          "end": 2108.3,
+          "text": "这个再加上一个",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2108.3,
+          "end": 2109.3,
+          "text": "我现在就用了一个",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 2109.3,
+          "end": 2110.3,
+          "text": "一只中间的一个",
+          "reasons": [
+            "avg_logprob=-1.19"
+          ]
+        },
+        {
+          "start": 5727.4,
+          "end": 5728.44,
+          "text": "我也要看",
+          "reasons": [
+            "avg_logprob=-2.53"
+          ]
+        },
+        {
+          "start": 5728.7,
+          "end": 5729.5,
+          "text": "我先看",
+          "reasons": [
+            "avg_logprob=-2.53"
+          ]
+        },
+        {
+          "start": 5729.5,
+          "end": 5730.2,
+          "text": "你再看",
+          "reasons": [
+            "avg_logprob=-2.53"
+          ]
+        },
+        {
+          "start": 5730.5599999999995,
+          "end": 5731.94,
+          "text": "让你再看",
+          "reasons": [
+            "avg_logprob=-2.53"
+          ]
+        },
+        {
+          "start": 5732.339999999999,
+          "end": 5733.16,
+          "text": "你再看",
+          "reasons": [
+            "avg_logprob=-2.53"
+          ]
+        },
+        {
+          "start": 5733.379999999999,
+          "end": 5734.0199999999995,
+          "text": "我先看",
+          "reasons": [
+            "avg_logprob=-2.53"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 04:21:42"
+  },
+  {
+    "index": 18,
+    "name": "P9-第9天：算法逆向&散列对称非对称&JS源码逆向&AES&DES&RSA&SHA.mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\P9-第9天：算法逆向&散列对称非对称&JS源码逆向&AES&DES&RSA&SHA.mp4",
+    "output_dir": "transcripts\\18_P9-第9天：算法逆向&散列对称非对称&JS源码逆向&AES&DES&RSA&SHA",
+    "audio": ".asr_cache\\audio\\18_P9-第9天：算法逆向&散列对称非对称&JS源码逆向&AES&DES&RSA&SHA.wav",
+    "duration": 5841.0956875,
+    "quality": {
+      "segment_count": 3296,
+      "suspicious_count": 0,
+      "suspicious": []
+    },
+    "completed_at": "2026-05-17 04:26:41"
+  },
+  {
+    "index": 19,
+    "name": "【基础入门】第1天-Web应用&架构搭建&站库分离&路由访问&配置受限&DNS解析【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版 .mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\【基础入门】第1天-Web应用&架构搭建&站库分离&路由访问&配置受限&DNS解析【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版 .mp4",
+    "output_dir": "transcripts\\19_【基础入门】第1天-Web应用&架构搭建&站库分离&路由访问&配置受限&DNS解析【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版",
+    "audio": ".asr_cache\\audio\\19_【基础入门】第1天-Web应用&架构搭建&站库分离&路由访问&配置受限&DNS解析【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版.wav",
+    "duration": 5512.9173125,
+    "quality": {
+      "segment_count": 2930,
+      "suspicious_count": 65,
+      "suspicious": [
+        {
+          "start": 1015.46,
+          "end": 1017.46,
+          "text": "可以认定。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1017.46,
+          "end": 1018.46,
+          "text": "这是这个问题。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1018.46,
+          "end": 1019.46,
+          "text": "这是一个问题。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1019.46,
+          "end": 1021.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1021.46,
+          "end": 1022.46,
+          "text": "我可以认为这个问题。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1022.46,
+          "end": 1023.46,
+          "text": "如果说你个问题的问题。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1023.46,
+          "end": 1024.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1024.46,
+          "end": 1025.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1025.46,
+          "end": 1026.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1026.46,
+          "end": 1027.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1027.46,
+          "end": 1028.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1028.46,
+          "end": 1029.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1029.46,
+          "end": 1030.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1030.46,
+          "end": 1031.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 1031.46,
+          "end": 1033.46,
+          "text": "你能理解一下。",
+          "reasons": [
+            "compression=3.24"
+          ]
+        },
+        {
+          "start": 2440.18,
+          "end": 2442.18,
+          "text": "重新再重新再重新再起用这个",
+          "reasons": [
+            "compression=15.71"
+          ]
+        },
+        {
+          "start": 3236.58,
+          "end": 3237.58,
+          "text": "打准备看一下啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3237.58,
+          "end": 3238.58,
+          "text": "我们看一下啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3238.58,
+          "end": 3239.58,
+          "text": "我们看一下啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3239.58,
+          "end": 3240.58,
+          "text": "这个啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3240.58,
+          "end": 3241.58,
+          "text": "这个啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3241.58,
+          "end": 3242.58,
+          "text": "这个啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3242.58,
+          "end": 3243.58,
+          "text": "这个啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3243.58,
+          "end": 3244.58,
+          "text": "这一套就是啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3244.58,
+          "end": 3245.58,
+          "text": "的啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3245.58,
+          "end": 3246.58,
+          "text": "这一套就是啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3246.58,
+          "end": 3247.58,
+          "text": "只向这个例子",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3247.58,
+          "end": 3248.58,
+          "text": "这要不要搞错了啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3248.58,
+          "end": 3249.58,
+          "text": "只向这个例子",
+          "reasons": [
+            "compression=5.15"
+          ]
+        },
+        {
+          "start": 3249.58,
+          "end": 3250.58,
+          "text": "这要不要搞错了啊",
+          "reasons": [
+            "compression=5.15"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 04:32:09"
+  },
+  {
+    "index": 20,
+    "name": "第2天：Web架构&前后端分离站&Docker容器站&集成软件站&建站分配【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版 (完).mp4",
+    "source": "原始视频素材\\【小迪安全】全栈网络安全 _ 渗透测试 _ 高级红蓝对抗 V2024最新版 (完)\\第2天：Web架构&前后端分离站&Docker容器站&集成软件站&建站分配【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版 (完).mp4",
+    "output_dir": "transcripts\\20_第2天：Web架构&前后端分离站&Docker容器站&集成软件站&建站分配【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版 (完)",
+    "audio": ".asr_cache\\audio\\20_第2天：Web架构&前后端分离站&Docker容器站&集成软件站&建站分配【小迪安全】全栈网络安全 渗透测试 高级红蓝对抗 V2024最新版 (完).wav",
+    "duration": 5985.408,
+    "quality": {
+      "segment_count": 3005,
+      "suspicious_count": 70,
+      "suspicious": [
+        {
+          "start": 1948.06,
+          "end": 1957.06,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-0.91"
+          ]
+        },
+        {
+          "start": 1957.06,
+          "end": 1970.06,
+          "text": "好了",
+          "reasons": [
+            "avg_logprob=-0.91"
+          ]
+        },
+        {
+          "start": 1970.06,
+          "end": 1971.06,
+          "text": "下的到左面",
+          "reasons": [
+            "avg_logprob=-0.91"
+          ]
+        },
+        {
+          "start": 2392.06,
+          "end": 2393.06,
+          "text": "把你把你把你把你把你",
+          "reasons": [
+            "possible repetition"
+          ]
+        },
+        {
+          "start": 3083.26,
+          "end": 3084.26,
+          "text": "好",
+          "reasons": [
+            "avg_logprob=-1.37"
+          ]
+        },
+        {
+          "start": 3085.0600000000004,
+          "end": 3085.6600000000003,
+          "text": "嗯",
+          "reasons": [
+            "avg_logprob=-1.37"
+          ]
+        },
+        {
+          "start": 3098.26,
+          "end": 3098.5600000000004,
+          "text": "完了",
+          "reasons": [
+            "avg_logprob=-1.37"
+          ]
+        },
+        {
+          "start": 3098.5600000000004,
+          "end": 3100.26,
+          "text": "我把明令稿忘记了",
+          "reasons": [
+            "avg_logprob=-1.37"
+          ]
+        },
+        {
+          "start": 3178.96,
+          "end": 3181.2200000000003,
+          "text": "把这边的关键",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3181.2200000000003,
+          "end": 3181.42,
+          "text": "然后呢",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3181.42,
+          "end": 3182.8,
+          "text": "把他按键",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3182.8,
+          "end": 3184.5,
+          "text": "然后呢",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3184.5,
+          "end": 3185.2400000000002,
+          "text": "把他按键",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3185.5,
+          "end": 3186.62,
+          "text": "把他按键",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3189.2200000000003,
+          "end": 3189.7200000000003,
+          "text": "好把他按键",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3189.7200000000003,
+          "end": 3190.1,
+          "text": "把他按键",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3190.1,
+          "end": 3191.26,
+          "text": "暂停掉",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3191.26,
+          "end": 3191.66,
+          "text": "暂停掉之后呢",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3191.66,
+          "end": 3192.26,
+          "text": "这边就防复不了了",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3192.9,
+          "end": 3193.2200000000003,
+          "text": "哦",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 3193.2200000000003,
+          "end": 3194.62,
+          "text": "现在也没有了啊",
+          "reasons": [
+            "avg_logprob=-1.49"
+          ]
+        },
+        {
+          "start": 5120.18,
+          "end": 5121.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5121.18,
+          "end": 5122.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5122.18,
+          "end": 5123.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5123.18,
+          "end": 5124.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5124.18,
+          "end": 5126.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5126.18,
+          "end": 5127.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5127.18,
+          "end": 5128.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5128.18,
+          "end": 5129.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        },
+        {
+          "start": 5129.18,
+          "end": 5130.18,
+          "text": "行",
+          "reasons": [
+            "compression=5.14"
+          ]
+        }
+      ]
+    },
+    "completed_at": "2026-05-17 04:38:24"
+  }
+]

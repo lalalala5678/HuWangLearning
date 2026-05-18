@@ -1,0 +1,277 @@
+{
+  "segment_count": 1971,
+  "suspicious_count": 53,
+  "suspicious": [
+    {
+      "start": 537.1,
+      "end": 538.1,
+      "text": "刚才有人问什么东西啊。",
+      "reasons": [
+        "compression=2.97"
+      ]
+    },
+    {
+      "start": 538.1,
+      "end": 540.1,
+      "text": "这一天讲,谁的人绕过,能不能试试找这个盒子。",
+      "reasons": [
+        "compression=2.97"
+      ]
+    },
+    {
+      "start": 540.1,
+      "end": 543.1,
+      "text": "这一天讲,谁的人绕过,能不能试试找这个盒子。",
+      "reasons": [
+        "compression=2.97"
+      ]
+    },
+    {
+      "start": 543.1,
+      "end": 545.1,
+      "text": "这一天讲,谁的人绕过能不能试试找这个盒子。",
+      "reasons": [
+        "compression=2.97"
+      ]
+    },
+    {
+      "start": 545.1,
+      "end": 547.1,
+      "text": "这一天讲,谁人绕过呢,能不能试试找这个盒子。",
+      "reasons": [
+        "compression=2.97"
+      ]
+    },
+    {
+      "start": 547.1,
+      "end": 561.1,
+      "text": "这一天讲,谁的人绕过呢,能不能试试找这个盒子。",
+      "reasons": [
+        "compression=2.97"
+      ]
+    },
+    {
+      "start": 864.78,
+      "end": 894.78,
+      "text": "这个是赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢赢�",
+      "reasons": [
+        "compression=12.11",
+        "possible repetition"
+      ]
+    },
+    {
+      "start": 2859.16,
+      "end": 2859.68,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2859.68,
+      "end": 2860.3399999999997,
+      "text": "对",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2860.66,
+      "end": 2860.96,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2861.3399999999997,
+      "end": 2862.08,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2862.24,
+      "end": 2862.8799999999997,
+      "text": "对",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2863.68,
+      "end": 2864.02,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2864.02,
+      "end": 2864.62,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2865.2799999999997,
+      "end": 2866.12,
+      "text": "什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2866.44,
+      "end": 2867.52,
+      "text": "你怎么还能够",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2867.52,
+      "end": 2868.08,
+      "text": "给你",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2868.7,
+      "end": 2868.8799999999997,
+      "text": "你怎么还能够",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2868.8799999999997,
+      "end": 2869.7,
+      "text": "你怎么还在来",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2869.92,
+      "end": 2870.54,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2870.68,
+      "end": 2871.52,
+      "text": "我找到",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2871.7599999999998,
+      "end": 2872.16,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2872.56,
+      "end": 2873.06,
+      "text": "什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2873.44,
+      "end": 2873.56,
+      "text": "是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2873.7799999999997,
+      "end": 2874.52,
+      "text": "我想",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2874.52,
+      "end": 2874.66,
+      "text": "这才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2875.04,
+      "end": 2875.08,
+      "text": "说",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2875.3199999999997,
+      "end": 2875.74,
+      "text": "你怎么还在",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2875.8599999999997,
+      "end": 2876.3799999999997,
+      "text": "那才是什么呢",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    },
+    {
+      "start": 2876.56,
+      "end": 2877.8199999999997,
+      "text": "我还在上",
+      "reasons": [
+        "avg_logprob=-2.28",
+        "compression=3.23"
+      ]
+    }
+  ],
+  "removed_hallucinations": [
+    {
+      "start": 502.1,
+      "end": 507.1,
+      "text": "。"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "segment_count": 6675,
+  "suspicious_count": 91,
+  "suspicious": [
+    {
+      "start": 3817.04,
+      "end": 3818.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3818.04,
+      "end": 3821.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3821.04,
+      "end": 3823.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3823.04,
+      "end": 3824.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3824.04,
+      "end": 3825.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3825.04,
+      "end": 3826.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3826.04,
+      "end": 3827.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3827.04,
+      "end": 3829.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 3829.04,
+      "end": 3830.04,
+      "text": "10d5A90",
+      "reasons": [
+        "compression=3.50"
+      ]
+    },
+    {
+      "start": 4656.44,
+      "end": 4657.2,
+      "text": "是这个里面吗",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4657.719999999999,
+      "end": 4658.48,
+      "text": "不是不是",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4658.74,
+      "end": 4659.759999999999,
+      "text": "这里",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4660.0199999999995,
+      "end": 4661.82,
+      "text": "应该是这个",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4662.08,
+      "end": 4662.58,
+      "text": "startup",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4662.839999999999,
+      "end": 4663.599999999999,
+      "text": "应该是这里面",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4663.86,
+      "end": 4664.639999999999,
+      "text": "好像是在这里配置的啊",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4664.879999999999,
+      "end": 4665.66,
+      "text": "看一下",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 4670.280000000001,
+      "end": 4696.38,
+      "text": "它配置这个加瓦的",
+      "reasons": [
+        "avg_logprob=-0.99"
+      ]
+    },
+    {
+      "start": 6364.98,
+      "end": 6365.5,
+      "text": "我创建的",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 6366.259999999999,
+      "end": 6367.0199999999995,
+      "text": "然后呢",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 6367.0199999999995,
+      "end": 6367.799999999999,
+      "text": "创建的目录",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 6368.0599999999995,
+      "end": 6368.82,
+      "text": "然后呢在这里编辑一下",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 6369.08,
+      "end": 6370.62,
+      "text": "把刚才的规则",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 6371.12,
+      "end": 6371.379999999999,
+      "text": "写进去",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 6371.639999999999,
+      "end": 6372.139999999999,
+      "text": "好我们保存一下",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 6372.4,
+      "end": 6373.179999999999,
+      "text": "那么这里是",
+      "reasons": [
+        "avg_logprob=-0.87"
+      ]
+    },
+    {
+      "start": 7354.66,
+      "end": 7355.36,
+      "text": "这个UR2-3",
+      "reasons": [
+        "compression=3.19"
+      ]
+    },
+    {
+      "start": 7355.36,
+      "end": 7356.2,
+      "text": "这个UR1-1",
+      "reasons": [
+        "compression=3.19"
+      ]
+    },
+    {
+      "start": 7356.2,
+      "end": 7356.46,
+      "text": "这个UR2-1",
+      "reasons": [
+        "compression=3.19"
+      ]
+    },
+    {
+      "start": 7356.46,
+      "end": 7357.48,
+      "text": "这个UR2-2",
+      "reasons": [
+        "compression=3.19"
+      ]
+    }
+  ],
+  "removed_hallucinations": [
+    {
+      "start": 261.7,
+      "end": 280.7,
+      "text": "。"
+    }
+  ]
+}

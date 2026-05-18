@@ -1,0 +1,246 @@
+{
+  "segment_count": 3597,
+  "suspicious_count": 45,
+  "suspicious": [
+    {
+      "start": 3346.16,
+      "end": 3351.56,
+      "text": "这",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3351.56,
+      "end": 3353.56,
+      "text": "这个代理我开了吗",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3353.56,
+      "end": 3355.06,
+      "text": "关一下",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3362.56,
+      "end": 3363.2599999999998,
+      "text": "我先打开一下",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 3364.66,
+      "end": 3365.2599999999998,
+      "text": "我先打开一下",
+      "reasons": [
+        "avg_logprob=-0.89"
+      ]
+    },
+    {
+      "start": 4159.679999999999,
+      "end": 4169.38,
+      "text": "好这个是我们的这个这个这个这个这个这个这个这个这个这个这个这个",
+      "reasons": [
+        "possible repetition"
+      ]
+    },
+    {
+      "start": 4354.72,
+      "end": 4355.72,
+      "text": "登录",
+      "reasons": [
+        "avg_logprob=-0.91"
+      ]
+    },
+    {
+      "start": 4355.72,
+      "end": 4356.72,
+      "text": "那",
+      "reasons": [
+        "avg_logprob=-0.91"
+      ]
+    },
+    {
+      "start": 4356.72,
+      "end": 4357.72,
+      "text": "诺",
+      "reasons": [
+        "avg_logprob=-0.91"
+      ]
+    },
+    {
+      "start": 5937.72,
+      "end": 5938.72,
+      "text": "写个文件",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5938.72,
+      "end": 5939.72,
+      "text": "写个文件",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5939.72,
+      "end": 5940.72,
+      "text": "写get.date.pp",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5940.72,
+      "end": 5941.72,
+      "text": "啊",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5941.72,
+      "end": 5942.72,
+      "text": "结收",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5942.72,
+      "end": 5943.72,
+      "text": "data后面的什么",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5943.72,
+      "end": 5944.72,
+      "text": "然后这个的数据",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5944.72,
+      "end": 5945.72,
+      "text": "又从哪里呢",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5945.72,
+      "end": 5946.72,
+      "text": "哪里呢",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5946.72,
+      "end": 5947.72,
+      "text": "这边呢",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5947.72,
+      "end": 5947.92,
+      "text": "就是说",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5947.92,
+      "end": 5948.72,
+      "text": "就是说",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5948.72,
+      "end": 5949.72,
+      "text": "这边呢",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5949.72,
+      "end": 5950.72,
+      "text": "这个是这个",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5950.72,
+      "end": 5951.72,
+      "text": "那种的",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5951.72,
+      "end": 5952.72,
+      "text": "一个",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5952.72,
+      "end": 5953.72,
+      "text": "就是说",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5953.72,
+      "end": 5954.22,
+      "text": "这个",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5954.22,
+      "end": 5955.58,
+      "text": "这个",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5955.58,
+      "end": 5955.72,
+      "text": "这个",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    },
+    {
+      "start": 5955.72,
+      "end": 5956.72,
+      "text": "就是这个",
+      "reasons": [
+        "avg_logprob=-0.95"
+      ]
+    }
+  ]
+}
