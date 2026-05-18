@@ -1,0 +1,12 @@
+.asr_cache/
+.venv-asr/
+原始视频素材/
+transcripts/
+ai_ready_transcripts/
+scripts/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+
