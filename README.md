@@ -4,8 +4,8 @@
 
 当前已同步的核心成果：
 
-- `manual_optimized_transcripts/`：20 份课程文稿的手动优化版，按原课程顺序整理，可直接用于后续 AI 阅读、问答和复习。
-- `ai_ready_transcripts/`：ASR 清洗后的可读文稿。
+- `manual_optimized_transcripts/`：20 份课程文稿的手动优化版，按课程顺序整理，保留分段时间线。
+- `ai_ready_transcripts/`：面向 AI 投喂的纯正文版本，已删除来源、时长、处理说明和时间戳等非课程正文信息。
 - `transcripts/`：原始转写产物、时间戳、字幕、质量报告和审计报告。
 - `scripts/`：转写、审计、规范化和抽样检查脚本。
 - `题库/`：本地题库/面试经历文本。

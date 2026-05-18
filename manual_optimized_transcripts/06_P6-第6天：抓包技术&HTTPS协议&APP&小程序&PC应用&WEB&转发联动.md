@@ -1,12 +1,5 @@
 # P6-第6天：抓包技术&HTTPS协议&APP&小程序&PC应用&WEB&转发联动
 
-- Source video: `P6-第6天：抓包技术&HTTPS协议&APP&小程序&PC应用&WEB&转发联动.mp4`
-- Duration: `01:46:22.848`
-- Transcript type: 手动优化文稿
-- 术语校正重点：抓包、HTTP、HTTPS、证书、CA 证书、浏览器证书、安卓模拟器、Fiddler、Charles、Burp Suite、Proxy、Proxy Listener、Intercept、Forward、Drop、HTTP History、Wi-Fi 代理、系统代理、Proxifier、微信小程序、PC 应用、腾讯文档、进程转发、证书校验、代理检测、Wireshark、科来网络分析系统等。
-
-## 优化文稿
-
 [00:00:00.000 - 00:02:00.000] 今天讲第六课：抓包技术。抓包本身能讲很多次课，因为除了基础使用，还涉及不同协议、防护、代理检测、证书校验和绕过等内容。今天只讲最基础的一部分，范围限定在 HTTP 和 HTTPS 抓包。目标对象包括四类：Web 网站、手机 APP、小程序、PC 端应用。演示工具主要是 Fiddler、Charles、Burp Suite，后面课程再讲 Wireshark、科来网络分析系统等用于其他协议或更底层流量的工具。
 
 [00:02:00.000 - 00:03:38.460] 本节目标有四点：第一，安装并配置抓包工具，尤其是证书和代理环境；第二，了解 Fiddler、Charles、Burp Suite 的基本使用；第三，学会针对 Web、APP、小程序、PC 应用抓 HTTP/HTTPS 流量；第四，明确今天这些工具抓的是 HTTP/HTTPS，不代表任何应用、任何协议都能抓。如果目标数据不走 HTTP/HTTPS，用这些工具抓不到是正常现象。

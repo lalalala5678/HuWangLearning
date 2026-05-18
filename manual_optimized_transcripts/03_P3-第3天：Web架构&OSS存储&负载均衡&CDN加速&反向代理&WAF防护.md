@@ -1,12 +1,5 @@
 # P3-第3天：Web架构&OSS存储&负载均衡&CDN加速&反向代理&WAF防护
 
-- Source video: `P3-第3天：Web架构&OSS存储&负载均衡&CDN加速&反向代理&WAF防护.mp4`
-- Duration: `01:28:10.581`
-- Transcript type: 手动优化文稿
-- 术语校正重点：WAF、Web Application Firewall、IIS、D盾、CDN、ICP备案、全站加速、源站、CNAME、OSS、Bucket、Endpoint、AccessKey、SecretKey、AK/SK、正向代理、反向代理、Nginx、负载均衡、权重、信息收集等。
-
-## 优化文稿
-
 [00:00:00.000 - 00:01:04.800] 今天讲 Web 架构里的几种常见形态，主要包括 CDN、WAF、OSS 存储、反向代理、正向代理和负载均衡。这些东西在真实网站架构中经常出现，它们会直接影响后续安全测试的思路、目标确认和漏洞验证方式。先看 WAF。WAF 的全称是 Web Application Firewall，也就是 Web 应用防火墙，它的定位就是给网站应用提供防护。
 
 [00:01:04.800 - 00:02:49.000] 从产品作用上看，WAF 本来就是为了防 Web 攻击。WAF 的类型很多，常见的有硬件型 WAF、软件型 WAF、云 WAF，以及网站自身内置的 WAF。企业场景里商业硬件或云 WAF 更多，个人测试环境通常用软件型 WAF。这里先不深入讲产品细节，只看它对网站安全测试的影响。演示环境是 Windows Server 加 IIS，再配一个免费的 D盾 WAF。服务器上已经搭好了 IIS 网站，先把 D盾防护移除，观察没有 WAF 时的状态。

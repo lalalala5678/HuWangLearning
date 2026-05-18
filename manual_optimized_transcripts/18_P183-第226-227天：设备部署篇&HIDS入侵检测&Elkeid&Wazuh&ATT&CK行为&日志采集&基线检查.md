@@ -1,12 +1,5 @@
 # P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查
 
-- Source video: `P183-第226-227天：设备部署篇&HIDS入侵检测&Elkeid&Wazuh&ATT&CK行为&日志采集&基线检查.mp4`
-- Duration: `02:44:27.482`
-- 优化类型：在保留原课顺序、时间线和知识点的基础上，对 ASR 文稿进行人工语义校正、术语纠错和通顺化整理。
-- 术语校正重点：HIDS、NIDS、Snort、Suricata、Elkeid、Wazuh、Agent、MITRE ATT&CK、SCA、FIM、WAF、SafeLine 雷池、HFish 蜜罐、JumpServer 堡垒机、YAML 规则等。
-
-## 优化文稿
-
 [00:00:00 - 00:04:41] 上节课讲的是 IDS 里的 NIDS，也就是基于网络流量的入侵检测，演示了 Snort 和 Suricata。这节课继续讲 IDS 的另一个分类：HIDS，也就是基于主机的入侵检测系统。
 
 NIDS 和 HIDS 都属于入侵检测系统，但检测位置和工作原理不一样。NIDS 部署在网络流量经过的位置，通过抓包、协议解析和规则匹配，在流量还没有到达主机或刚要到达主机时发现攻击行为。HIDS 则是在主机上安装客户端或 Agent，由 Agent 收集主机上的日志、进程、端口、文件、账号、配置、命令执行等数据，再把这些数据回传到服务端进行分析。简单来说，NIDS 关注“网络里发生了什么”，HIDS 关注“主机上发生了什么”。

@@ -1,12 +1,5 @@
 # P4-第4天：APP架构&小程序&H5+Vue语言&Web封装&原生开发&Flutter
 
-- Source video: `P4-第4天：APP架构&小程序&H5+Vue语言&Web封装&原生开发&Flutter.mp4`
-- Duration: `01:15:44.000`
-- Transcript type: 手动优化文稿
-- 术语校正重点：APP、小程序、Web 封装、套壳、原生开发、Android、iOS、Java、Objective-C、Android Studio、APK、H5、HTML5、Vue、JavaScript、HBuilderX、uni-app、微信开发者工具、AppID、API、接口、反编译、抓包、HTTP、HTTPS、证书校验、Socket、自定义协议等。
-
-## 优化文稿
-
 [00:00:00.000 - 00:01:29.900] 今天主要讲 APP 和小程序的架构认知，演示内容会比较多，目的是为后面的移动安全、小程序安全和信息收集做准备。除了普通 Web 站点，真实目标还可能是 APP、小程序。小程序不只微信有，百度、支付宝、QQ 等平台也有类似形态，它们底层思路大体相通。APP 在安全测试里也很常见，所以需要先知道 APP 和小程序是怎么开发出来的。
 
 [00:01:29.900 - 00:02:48.900] 从开发方式看，APP 可以粗略分成几类：第一类是原生开发，例如 Android 端常见 Java/Kotlin，iOS 端常见 Objective-C/Swift；第二类是 H5/HTML5 开发；第三类是 Vue、uni-app、Flutter 这类前端或跨端框架开发；第四类是 Web 封装，也就是把一个网站套进 APP 壳里。后续安全测试思路要根据它的实现方式来判断，不能把所有 APP 都当成同一种东西。
